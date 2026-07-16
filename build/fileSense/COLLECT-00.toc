@@ -1,0 +1,2759 @@
+([('LIBBZ2.dll', 'D:\\anaconda3\\Library\\bin\\LIBBZ2.dll', 'BINARY'),
+  ('Levenshtein\\levenshtein_cpp.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\Levenshtein\\levenshtein_cpp.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('MSVCP140.dll', 'D:\\anaconda3\\MSVCP140.dll', 'BINARY'),
+  ('VCOMP140.DLL', 'D:\\anaconda3\\VCOMP140.DLL', 'BINARY'),
+  ('VCRUNTIME140.dll', 'D:\\anaconda3\\VCRUNTIME140.dll', 'BINARY'),
+  ('VCRUNTIME140_1.dll', 'D:\\anaconda3\\VCRUNTIME140_1.dll', 'BINARY'),
+  ('_asyncio.pyd', 'D:\\anaconda3\\DLLs\\_asyncio.pyd', 'EXTENSION'),
+  ('_bz2.pyd', 'D:\\anaconda3\\DLLs\\_bz2.pyd', 'EXTENSION'),
+  ('_cffi_backend.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\_cffi_backend.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('_ctypes.pyd', 'D:\\anaconda3\\DLLs\\_ctypes.pyd', 'EXTENSION'),
+  ('_decimal.pyd', 'D:\\anaconda3\\DLLs\\_decimal.pyd', 'EXTENSION'),
+  ('_elementtree.pyd', 'D:\\anaconda3\\DLLs\\_elementtree.pyd', 'EXTENSION'),
+  ('_hashlib.pyd', 'D:\\anaconda3\\DLLs\\_hashlib.pyd', 'EXTENSION'),
+  ('_lzma.pyd', 'D:\\anaconda3\\DLLs\\_lzma.pyd', 'EXTENSION'),
+  ('_multiprocessing.pyd',
+   'D:\\anaconda3\\DLLs\\_multiprocessing.pyd',
+   'EXTENSION'),
+  ('_overlapped.pyd', 'D:\\anaconda3\\DLLs\\_overlapped.pyd', 'EXTENSION'),
+  ('_queue.pyd', 'D:\\anaconda3\\DLLs\\_queue.pyd', 'EXTENSION'),
+  ('_socket.pyd', 'D:\\anaconda3\\DLLs\\_socket.pyd', 'EXTENSION'),
+  ('_sqlite3.pyd', 'D:\\anaconda3\\DLLs\\_sqlite3.pyd', 'EXTENSION'),
+  ('_ssl.pyd', 'D:\\anaconda3\\DLLs\\_ssl.pyd', 'EXTENSION'),
+  ('_uuid.pyd', 'D:\\anaconda3\\DLLs\\_uuid.pyd', 'EXTENSION'),
+  ('_wmi.pyd', 'D:\\anaconda3\\DLLs\\_wmi.pyd', 'EXTENSION'),
+  ('api-ms-win-core-console-l1-1-0.dll',
+   'D:\\anaconda3\\api-ms-win-core-console-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-datetime-l1-1-0.dll',
+   'D:\\anaconda3\\api-ms-win-core-datetime-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-debug-l1-1-0.dll',
+   'D:\\anaconda3\\api-ms-win-core-debug-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-errorhandling-l1-1-0.dll',
+   'D:\\anaconda3\\api-ms-win-core-errorhandling-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-fibers-l1-1-0.dll',
+   'D:\\anaconda3\\api-ms-win-core-fibers-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-file-l1-1-0.dll',
+   'D:\\anaconda3\\api-ms-win-core-file-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-file-l1-2-0.dll',
+   'D:\\anaconda3\\api-ms-win-core-file-l1-2-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-file-l2-1-0.dll',
+   'D:\\anaconda3\\api-ms-win-core-file-l2-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-handle-l1-1-0.dll',
+   'D:\\anaconda3\\api-ms-win-core-handle-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-heap-l1-1-0.dll',
+   'D:\\anaconda3\\api-ms-win-core-heap-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-interlocked-l1-1-0.dll',
+   'D:\\anaconda3\\api-ms-win-core-interlocked-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-libraryloader-l1-1-0.dll',
+   'D:\\anaconda3\\api-ms-win-core-libraryloader-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-localization-l1-2-0.dll',
+   'D:\\anaconda3\\api-ms-win-core-localization-l1-2-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-memory-l1-1-0.dll',
+   'D:\\anaconda3\\api-ms-win-core-memory-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-namedpipe-l1-1-0.dll',
+   'D:\\anaconda3\\api-ms-win-core-namedpipe-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-processenvironment-l1-1-0.dll',
+   'D:\\anaconda3\\api-ms-win-core-processenvironment-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-processthreads-l1-1-0.dll',
+   'D:\\anaconda3\\api-ms-win-core-processthreads-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-processthreads-l1-1-1.dll',
+   'D:\\anaconda3\\api-ms-win-core-processthreads-l1-1-1.dll',
+   'BINARY'),
+  ('api-ms-win-core-profile-l1-1-0.dll',
+   'D:\\anaconda3\\api-ms-win-core-profile-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-rtlsupport-l1-1-0.dll',
+   'D:\\anaconda3\\api-ms-win-core-rtlsupport-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-string-l1-1-0.dll',
+   'D:\\anaconda3\\api-ms-win-core-string-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-synch-l1-1-0.dll',
+   'D:\\anaconda3\\api-ms-win-core-synch-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-synch-l1-2-0.dll',
+   'D:\\anaconda3\\api-ms-win-core-synch-l1-2-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-sysinfo-l1-1-0.dll',
+   'D:\\anaconda3\\api-ms-win-core-sysinfo-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-timezone-l1-1-0.dll',
+   'D:\\anaconda3\\api-ms-win-core-timezone-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-core-util-l1-1-0.dll',
+   'D:\\anaconda3\\api-ms-win-core-util-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-crt-conio-l1-1-0.dll',
+   'D:\\anaconda3\\api-ms-win-crt-conio-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-crt-convert-l1-1-0.dll',
+   'D:\\anaconda3\\api-ms-win-crt-convert-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-crt-environment-l1-1-0.dll',
+   'D:\\anaconda3\\api-ms-win-crt-environment-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-crt-filesystem-l1-1-0.dll',
+   'D:\\anaconda3\\api-ms-win-crt-filesystem-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-crt-heap-l1-1-0.dll',
+   'D:\\anaconda3\\api-ms-win-crt-heap-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-crt-locale-l1-1-0.dll',
+   'D:\\anaconda3\\api-ms-win-crt-locale-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-crt-math-l1-1-0.dll',
+   'D:\\anaconda3\\api-ms-win-crt-math-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-crt-private-l1-1-0.dll',
+   'D:\\anaconda3\\api-ms-win-crt-private-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-crt-process-l1-1-0.dll',
+   'D:\\anaconda3\\api-ms-win-crt-process-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-crt-runtime-l1-1-0.dll',
+   'D:\\anaconda3\\api-ms-win-crt-runtime-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-crt-stdio-l1-1-0.dll',
+   'D:\\anaconda3\\api-ms-win-crt-stdio-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-crt-string-l1-1-0.dll',
+   'D:\\anaconda3\\api-ms-win-crt-string-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-crt-time-l1-1-0.dll',
+   'D:\\anaconda3\\api-ms-win-crt-time-l1-1-0.dll',
+   'BINARY'),
+  ('api-ms-win-crt-utility-l1-1-0.dll',
+   'D:\\anaconda3\\api-ms-win-crt-utility-l1-1-0.dll',
+   'BINARY'),
+  ('base_library.zip',
+   'D:\\New folder\\FileManagement\\build\\fileSense\\base_library.zip',
+   'DATA'),
+  ('clr_loader\\ffi\\dlls\\amd64\\ClrLoader.dll',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\clr_loader\\ffi\\dlls\\amd64\\ClrLoader.dll',
+   'BINARY'),
+  ('clr_loader\\ffi\\dlls\\x86\\ClrLoader.dll',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\clr_loader\\ffi\\dlls\\x86\\ClrLoader.dll',
+   'BINARY'),
+  ('ffi.dll', 'D:\\anaconda3\\Library\\bin\\ffi.dll', 'BINARY'),
+  ('fileSense.exe',
+   'D:\\New folder\\FileManagement\\build\\fileSense\\fileSense.exe',
+   'EXECUTABLE'),
+  ('libcrypto-3-x64.dll',
+   'C:\\Program Files\\HP\\HP One Agent\\libcrypto-3-x64.dll',
+   'BINARY'),
+  ('libexpat.dll', 'D:\\anaconda3\\Library\\bin\\libexpat.dll', 'BINARY'),
+  ('liblzma.dll', 'D:\\anaconda3\\Library\\bin\\liblzma.dll', 'BINARY'),
+  ('libmpdec-4.dll', 'D:\\anaconda3\\Library\\bin\\libmpdec-4.dll', 'BINARY'),
+  ('libssl-3-x64.dll',
+   'C:\\Program Files\\HP\\HP One Agent\\libssl-3-x64.dll',
+   'BINARY'),
+  ('numpy-2.5.1.dist-info\\DELVEWHEEL',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\numpy-2.5.1.dist-info\\DELVEWHEEL',
+   'DATA'),
+  ('numpy-2.5.1.dist-info\\INSTALLER',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\numpy-2.5.1.dist-info\\INSTALLER',
+   'DATA'),
+  ('numpy-2.5.1.dist-info\\METADATA',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\numpy-2.5.1.dist-info\\METADATA',
+   'DATA'),
+  ('numpy-2.5.1.dist-info\\RECORD',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\numpy-2.5.1.dist-info\\RECORD',
+   'DATA'),
+  ('numpy-2.5.1.dist-info\\REQUESTED',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\numpy-2.5.1.dist-info\\REQUESTED',
+   'DATA'),
+  ('numpy-2.5.1.dist-info\\WHEEL',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\numpy-2.5.1.dist-info\\WHEEL',
+   'DATA'),
+  ('numpy-2.5.1.dist-info\\entry_points.txt',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\numpy-2.5.1.dist-info\\entry_points.txt',
+   'DATA'),
+  ('numpy-2.5.1.dist-info\\licenses\\LICENSE.txt',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\numpy-2.5.1.dist-info\\licenses\\LICENSE.txt',
+   'DATA'),
+  ('numpy-2.5.1.dist-info\\licenses\\numpy\\_core\\include\\numpy\\libdivide\\LICENSE.txt',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\numpy-2.5.1.dist-info\\licenses\\numpy\\_core\\include\\numpy\\libdivide\\LICENSE.txt',
+   'DATA'),
+  ('numpy-2.5.1.dist-info\\licenses\\numpy\\_core\\src\\common\\pythoncapi-compat\\COPYING',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\numpy-2.5.1.dist-info\\licenses\\numpy\\_core\\src\\common\\pythoncapi-compat\\COPYING',
+   'DATA'),
+  ('numpy-2.5.1.dist-info\\licenses\\numpy\\_core\\src\\highway\\LICENSE',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\numpy-2.5.1.dist-info\\licenses\\numpy\\_core\\src\\highway\\LICENSE',
+   'DATA'),
+  ('numpy-2.5.1.dist-info\\licenses\\numpy\\_core\\src\\multiarray\\dragon4_LICENSE.txt',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\numpy-2.5.1.dist-info\\licenses\\numpy\\_core\\src\\multiarray\\dragon4_LICENSE.txt',
+   'DATA'),
+  ('numpy-2.5.1.dist-info\\licenses\\numpy\\_core\\src\\npysort\\x86-simd-sort\\LICENSE.md',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\numpy-2.5.1.dist-info\\licenses\\numpy\\_core\\src\\npysort\\x86-simd-sort\\LICENSE.md',
+   'DATA'),
+  ('numpy-2.5.1.dist-info\\licenses\\numpy\\_core\\src\\umath\\svml\\LICENSE',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\numpy-2.5.1.dist-info\\licenses\\numpy\\_core\\src\\umath\\svml\\LICENSE',
+   'DATA'),
+  ('numpy-2.5.1.dist-info\\licenses\\numpy\\fft\\pocketfft\\LICENSE.md',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\numpy-2.5.1.dist-info\\licenses\\numpy\\fft\\pocketfft\\LICENSE.md',
+   'DATA'),
+  ('numpy-2.5.1.dist-info\\licenses\\numpy\\linalg\\lapack_lite\\LICENSE.txt',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\numpy-2.5.1.dist-info\\licenses\\numpy\\linalg\\lapack_lite\\LICENSE.txt',
+   'DATA'),
+  ('numpy-2.5.1.dist-info\\licenses\\numpy\\ma\\LICENSE',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\numpy-2.5.1.dist-info\\licenses\\numpy\\ma\\LICENSE',
+   'DATA'),
+  ('numpy-2.5.1.dist-info\\licenses\\numpy\\random\\LICENSE.md',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\numpy-2.5.1.dist-info\\licenses\\numpy\\random\\LICENSE.md',
+   'DATA'),
+  ('numpy-2.5.1.dist-info\\licenses\\numpy\\random\\src\\distributions\\LICENSE.md',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\numpy-2.5.1.dist-info\\licenses\\numpy\\random\\src\\distributions\\LICENSE.md',
+   'DATA'),
+  ('numpy-2.5.1.dist-info\\licenses\\numpy\\random\\src\\mt19937\\LICENSE.md',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\numpy-2.5.1.dist-info\\licenses\\numpy\\random\\src\\mt19937\\LICENSE.md',
+   'DATA'),
+  ('numpy-2.5.1.dist-info\\licenses\\numpy\\random\\src\\pcg64\\LICENSE.md',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\numpy-2.5.1.dist-info\\licenses\\numpy\\random\\src\\pcg64\\LICENSE.md',
+   'DATA'),
+  ('numpy-2.5.1.dist-info\\licenses\\numpy\\random\\src\\philox\\LICENSE.md',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\numpy-2.5.1.dist-info\\licenses\\numpy\\random\\src\\philox\\LICENSE.md',
+   'DATA'),
+  ('numpy-2.5.1.dist-info\\licenses\\numpy\\random\\src\\sfc64\\LICENSE.md',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\numpy-2.5.1.dist-info\\licenses\\numpy\\random\\src\\sfc64\\LICENSE.md',
+   'DATA'),
+  ('numpy-2.5.1.dist-info\\licenses\\numpy\\random\\src\\splitmix64\\LICENSE.md',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\numpy-2.5.1.dist-info\\licenses\\numpy\\random\\src\\splitmix64\\LICENSE.md',
+   'DATA'),
+  ('numpy.libs\\libscipy_openblas64_-b788215d9d47792bcba3a2e2a7114320.dll',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\numpy.libs\\libscipy_openblas64_-b788215d9d47792bcba3a2e2a7114320.dll',
+   'BINARY'),
+  ('numpy.libs\\msvcp140-a4c2229bdc2a2a630acdc095b4d86008.dll',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\numpy.libs\\msvcp140-a4c2229bdc2a2a630acdc095b4d86008.dll',
+   'BINARY'),
+  ('numpy\\_core\\_multiarray_tests.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\numpy\\_core\\_multiarray_tests.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('numpy\\_core\\_multiarray_umath.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\numpy\\_core\\_multiarray_umath.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('numpy\\fft\\_pocketfft_umath.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\numpy\\fft\\_pocketfft_umath.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('numpy\\linalg\\_umath_linalg.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\numpy\\linalg\\_umath_linalg.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('numpy\\random\\_bounded_integers.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\numpy\\random\\_bounded_integers.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('numpy\\random\\_common.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\numpy\\random\\_common.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('numpy\\random\\_generator.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\numpy\\random\\_generator.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('numpy\\random\\_mt19937.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\numpy\\random\\_mt19937.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('numpy\\random\\_pcg64.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\numpy\\random\\_pcg64.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('numpy\\random\\_philox.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\numpy\\random\\_philox.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('numpy\\random\\_sfc64.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\numpy\\random\\_sfc64.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('numpy\\random\\bit_generator.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\numpy\\random\\bit_generator.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('numpy\\random\\mtrand.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\numpy\\random\\mtrand.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('psutil\\_psutil_windows.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\psutil\\_psutil_windows.pyd',
+   'EXTENSION'),
+  ('pyexpat.pyd', 'D:\\anaconda3\\DLLs\\pyexpat.pyd', 'EXTENSION'),
+  ('python3.dll', 'D:\\anaconda3\\python3.dll', 'BINARY'),
+  ('python313.dll', 'D:\\anaconda3\\python313.dll', 'BINARY'),
+  ('pythonnet\\runtime\\Microsoft.Win32.Primitives.dll',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\pythonnet\\runtime\\Microsoft.Win32.Primitives.dll',
+   'BINARY'),
+  ('pythonnet\\runtime\\Python.Runtime.deps.json',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\pythonnet\\runtime\\Python.Runtime.deps.json',
+   'DATA'),
+  ('pythonnet\\runtime\\Python.Runtime.dll',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\pythonnet\\runtime\\Python.Runtime.dll',
+   'BINARY'),
+  ('pythonnet\\runtime\\Python.Runtime.xml',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\pythonnet\\runtime\\Python.Runtime.xml',
+   'DATA'),
+  ('pythonnet\\runtime\\System.AppContext.dll',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\pythonnet\\runtime\\System.AppContext.dll',
+   'BINARY'),
+  ('pythonnet\\runtime\\System.Collections.Concurrent.dll',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\pythonnet\\runtime\\System.Collections.Concurrent.dll',
+   'BINARY'),
+  ('pythonnet\\runtime\\System.Collections.NonGeneric.dll',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\pythonnet\\runtime\\System.Collections.NonGeneric.dll',
+   'BINARY'),
+  ('pythonnet\\runtime\\System.Collections.Specialized.dll',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\pythonnet\\runtime\\System.Collections.Specialized.dll',
+   'BINARY'),
+  ('pythonnet\\runtime\\System.Collections.dll',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\pythonnet\\runtime\\System.Collections.dll',
+   'BINARY'),
+  ('pythonnet\\runtime\\System.ComponentModel.EventBasedAsync.dll',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\pythonnet\\runtime\\System.ComponentModel.EventBasedAsync.dll',
+   'BINARY'),
+  ('pythonnet\\runtime\\System.ComponentModel.Primitives.dll',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\pythonnet\\runtime\\System.ComponentModel.Primitives.dll',
+   'BINARY'),
+  ('pythonnet\\runtime\\System.ComponentModel.TypeConverter.dll',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\pythonnet\\runtime\\System.ComponentModel.TypeConverter.dll',
+   'BINARY'),
+  ('pythonnet\\runtime\\System.ComponentModel.dll',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\pythonnet\\runtime\\System.ComponentModel.dll',
+   'BINARY'),
+  ('pythonnet\\runtime\\System.Console.dll',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\pythonnet\\runtime\\System.Console.dll',
+   'BINARY'),
+  ('pythonnet\\runtime\\System.Data.Common.dll',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\pythonnet\\runtime\\System.Data.Common.dll',
+   'BINARY'),
+  ('pythonnet\\runtime\\System.Diagnostics.Contracts.dll',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\pythonnet\\runtime\\System.Diagnostics.Contracts.dll',
+   'BINARY'),
+  ('pythonnet\\runtime\\System.Diagnostics.Debug.dll',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\pythonnet\\runtime\\System.Diagnostics.Debug.dll',
+   'BINARY'),
+  ('pythonnet\\runtime\\System.Diagnostics.FileVersionInfo.dll',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\pythonnet\\runtime\\System.Diagnostics.FileVersionInfo.dll',
+   'BINARY'),
+  ('pythonnet\\runtime\\System.Diagnostics.Process.dll',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\pythonnet\\runtime\\System.Diagnostics.Process.dll',
+   'BINARY'),
+  ('pythonnet\\runtime\\System.Diagnostics.StackTrace.dll',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\pythonnet\\runtime\\System.Diagnostics.StackTrace.dll',
+   'BINARY'),
+  ('pythonnet\\runtime\\System.Diagnostics.TextWriterTraceListener.dll',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\pythonnet\\runtime\\System.Diagnostics.TextWriterTraceListener.dll',
+   'BINARY'),
+  ('pythonnet\\runtime\\System.Diagnostics.Tools.dll',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\pythonnet\\runtime\\System.Diagnostics.Tools.dll',
+   'BINARY'),
+  ('pythonnet\\runtime\\System.Diagnostics.TraceSource.dll',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\pythonnet\\runtime\\System.Diagnostics.TraceSource.dll',
+   'BINARY'),
+  ('pythonnet\\runtime\\System.Diagnostics.Tracing.dll',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\pythonnet\\runtime\\System.Diagnostics.Tracing.dll',
+   'BINARY'),
+  ('pythonnet\\runtime\\System.Drawing.Primitives.dll',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\pythonnet\\runtime\\System.Drawing.Primitives.dll',
+   'BINARY'),
+  ('pythonnet\\runtime\\System.Dynamic.Runtime.dll',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\pythonnet\\runtime\\System.Dynamic.Runtime.dll',
+   'BINARY'),
+  ('pythonnet\\runtime\\System.Globalization.Calendars.dll',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\pythonnet\\runtime\\System.Globalization.Calendars.dll',
+   'BINARY'),
+  ('pythonnet\\runtime\\System.Globalization.Extensions.dll',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\pythonnet\\runtime\\System.Globalization.Extensions.dll',
+   'BINARY'),
+  ('pythonnet\\runtime\\System.Globalization.dll',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\pythonnet\\runtime\\System.Globalization.dll',
+   'BINARY'),
+  ('pythonnet\\runtime\\System.IO.Compression.ZipFile.dll',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\pythonnet\\runtime\\System.IO.Compression.ZipFile.dll',
+   'BINARY'),
+  ('pythonnet\\runtime\\System.IO.Compression.dll',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\pythonnet\\runtime\\System.IO.Compression.dll',
+   'BINARY'),
+  ('pythonnet\\runtime\\System.IO.FileSystem.DriveInfo.dll',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\pythonnet\\runtime\\System.IO.FileSystem.DriveInfo.dll',
+   'BINARY'),
+  ('pythonnet\\runtime\\System.IO.FileSystem.Primitives.dll',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\pythonnet\\runtime\\System.IO.FileSystem.Primitives.dll',
+   'BINARY'),
+  ('pythonnet\\runtime\\System.IO.FileSystem.Watcher.dll',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\pythonnet\\runtime\\System.IO.FileSystem.Watcher.dll',
+   'BINARY'),
+  ('pythonnet\\runtime\\System.IO.FileSystem.dll',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\pythonnet\\runtime\\System.IO.FileSystem.dll',
+   'BINARY'),
+  ('pythonnet\\runtime\\System.IO.IsolatedStorage.dll',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\pythonnet\\runtime\\System.IO.IsolatedStorage.dll',
+   'BINARY'),
+  ('pythonnet\\runtime\\System.IO.MemoryMappedFiles.dll',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\pythonnet\\runtime\\System.IO.MemoryMappedFiles.dll',
+   'BINARY'),
+  ('pythonnet\\runtime\\System.IO.Pipes.dll',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\pythonnet\\runtime\\System.IO.Pipes.dll',
+   'BINARY'),
+  ('pythonnet\\runtime\\System.IO.UnmanagedMemoryStream.dll',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\pythonnet\\runtime\\System.IO.UnmanagedMemoryStream.dll',
+   'BINARY'),
+  ('pythonnet\\runtime\\System.IO.dll',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\pythonnet\\runtime\\System.IO.dll',
+   'BINARY'),
+  ('pythonnet\\runtime\\System.Linq.Expressions.dll',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\pythonnet\\runtime\\System.Linq.Expressions.dll',
+   'BINARY'),
+  ('pythonnet\\runtime\\System.Linq.Parallel.dll',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\pythonnet\\runtime\\System.Linq.Parallel.dll',
+   'BINARY'),
+  ('pythonnet\\runtime\\System.Linq.Queryable.dll',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\pythonnet\\runtime\\System.Linq.Queryable.dll',
+   'BINARY'),
+  ('pythonnet\\runtime\\System.Linq.dll',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\pythonnet\\runtime\\System.Linq.dll',
+   'BINARY'),
+  ('pythonnet\\runtime\\System.Net.Http.dll',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\pythonnet\\runtime\\System.Net.Http.dll',
+   'BINARY'),
+  ('pythonnet\\runtime\\System.Net.NameResolution.dll',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\pythonnet\\runtime\\System.Net.NameResolution.dll',
+   'BINARY'),
+  ('pythonnet\\runtime\\System.Net.NetworkInformation.dll',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\pythonnet\\runtime\\System.Net.NetworkInformation.dll',
+   'BINARY'),
+  ('pythonnet\\runtime\\System.Net.Ping.dll',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\pythonnet\\runtime\\System.Net.Ping.dll',
+   'BINARY'),
+  ('pythonnet\\runtime\\System.Net.Primitives.dll',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\pythonnet\\runtime\\System.Net.Primitives.dll',
+   'BINARY'),
+  ('pythonnet\\runtime\\System.Net.Requests.dll',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\pythonnet\\runtime\\System.Net.Requests.dll',
+   'BINARY'),
+  ('pythonnet\\runtime\\System.Net.Security.dll',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\pythonnet\\runtime\\System.Net.Security.dll',
+   'BINARY'),
+  ('pythonnet\\runtime\\System.Net.Sockets.dll',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\pythonnet\\runtime\\System.Net.Sockets.dll',
+   'BINARY'),
+  ('pythonnet\\runtime\\System.Net.WebHeaderCollection.dll',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\pythonnet\\runtime\\System.Net.WebHeaderCollection.dll',
+   'BINARY'),
+  ('pythonnet\\runtime\\System.Net.WebSockets.Client.dll',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\pythonnet\\runtime\\System.Net.WebSockets.Client.dll',
+   'BINARY'),
+  ('pythonnet\\runtime\\System.Net.WebSockets.dll',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\pythonnet\\runtime\\System.Net.WebSockets.dll',
+   'BINARY'),
+  ('pythonnet\\runtime\\System.ObjectModel.dll',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\pythonnet\\runtime\\System.ObjectModel.dll',
+   'BINARY'),
+  ('pythonnet\\runtime\\System.Reflection.Extensions.dll',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\pythonnet\\runtime\\System.Reflection.Extensions.dll',
+   'BINARY'),
+  ('pythonnet\\runtime\\System.Reflection.Primitives.dll',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\pythonnet\\runtime\\System.Reflection.Primitives.dll',
+   'BINARY'),
+  ('pythonnet\\runtime\\System.Reflection.dll',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\pythonnet\\runtime\\System.Reflection.dll',
+   'BINARY'),
+  ('pythonnet\\runtime\\System.Resources.Reader.dll',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\pythonnet\\runtime\\System.Resources.Reader.dll',
+   'BINARY'),
+  ('pythonnet\\runtime\\System.Resources.ResourceManager.dll',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\pythonnet\\runtime\\System.Resources.ResourceManager.dll',
+   'BINARY'),
+  ('pythonnet\\runtime\\System.Resources.Writer.dll',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\pythonnet\\runtime\\System.Resources.Writer.dll',
+   'BINARY'),
+  ('pythonnet\\runtime\\System.Runtime.CompilerServices.VisualC.dll',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\pythonnet\\runtime\\System.Runtime.CompilerServices.VisualC.dll',
+   'BINARY'),
+  ('pythonnet\\runtime\\System.Runtime.Extensions.dll',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\pythonnet\\runtime\\System.Runtime.Extensions.dll',
+   'BINARY'),
+  ('pythonnet\\runtime\\System.Runtime.Handles.dll',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\pythonnet\\runtime\\System.Runtime.Handles.dll',
+   'BINARY'),
+  ('pythonnet\\runtime\\System.Runtime.InteropServices.RuntimeInformation.dll',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\pythonnet\\runtime\\System.Runtime.InteropServices.RuntimeInformation.dll',
+   'BINARY'),
+  ('pythonnet\\runtime\\System.Runtime.InteropServices.dll',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\pythonnet\\runtime\\System.Runtime.InteropServices.dll',
+   'BINARY'),
+  ('pythonnet\\runtime\\System.Runtime.Numerics.dll',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\pythonnet\\runtime\\System.Runtime.Numerics.dll',
+   'BINARY'),
+  ('pythonnet\\runtime\\System.Runtime.Serialization.Formatters.dll',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\pythonnet\\runtime\\System.Runtime.Serialization.Formatters.dll',
+   'BINARY'),
+  ('pythonnet\\runtime\\System.Runtime.Serialization.Json.dll',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\pythonnet\\runtime\\System.Runtime.Serialization.Json.dll',
+   'BINARY'),
+  ('pythonnet\\runtime\\System.Runtime.Serialization.Primitives.dll',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\pythonnet\\runtime\\System.Runtime.Serialization.Primitives.dll',
+   'BINARY'),
+  ('pythonnet\\runtime\\System.Runtime.Serialization.Xml.dll',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\pythonnet\\runtime\\System.Runtime.Serialization.Xml.dll',
+   'BINARY'),
+  ('pythonnet\\runtime\\System.Runtime.dll',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\pythonnet\\runtime\\System.Runtime.dll',
+   'BINARY'),
+  ('pythonnet\\runtime\\System.Security.Claims.dll',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\pythonnet\\runtime\\System.Security.Claims.dll',
+   'BINARY'),
+  ('pythonnet\\runtime\\System.Security.Cryptography.Algorithms.dll',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\pythonnet\\runtime\\System.Security.Cryptography.Algorithms.dll',
+   'BINARY'),
+  ('pythonnet\\runtime\\System.Security.Cryptography.Csp.dll',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\pythonnet\\runtime\\System.Security.Cryptography.Csp.dll',
+   'BINARY'),
+  ('pythonnet\\runtime\\System.Security.Cryptography.Encoding.dll',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\pythonnet\\runtime\\System.Security.Cryptography.Encoding.dll',
+   'BINARY'),
+  ('pythonnet\\runtime\\System.Security.Cryptography.Primitives.dll',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\pythonnet\\runtime\\System.Security.Cryptography.Primitives.dll',
+   'BINARY'),
+  ('pythonnet\\runtime\\System.Security.Cryptography.X509Certificates.dll',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\pythonnet\\runtime\\System.Security.Cryptography.X509Certificates.dll',
+   'BINARY'),
+  ('pythonnet\\runtime\\System.Security.Principal.dll',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\pythonnet\\runtime\\System.Security.Principal.dll',
+   'BINARY'),
+  ('pythonnet\\runtime\\System.Security.SecureString.dll',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\pythonnet\\runtime\\System.Security.SecureString.dll',
+   'BINARY'),
+  ('pythonnet\\runtime\\System.Text.Encoding.Extensions.dll',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\pythonnet\\runtime\\System.Text.Encoding.Extensions.dll',
+   'BINARY'),
+  ('pythonnet\\runtime\\System.Text.Encoding.dll',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\pythonnet\\runtime\\System.Text.Encoding.dll',
+   'BINARY'),
+  ('pythonnet\\runtime\\System.Text.RegularExpressions.dll',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\pythonnet\\runtime\\System.Text.RegularExpressions.dll',
+   'BINARY'),
+  ('pythonnet\\runtime\\System.Threading.Overlapped.dll',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\pythonnet\\runtime\\System.Threading.Overlapped.dll',
+   'BINARY'),
+  ('pythonnet\\runtime\\System.Threading.Tasks.Parallel.dll',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\pythonnet\\runtime\\System.Threading.Tasks.Parallel.dll',
+   'BINARY'),
+  ('pythonnet\\runtime\\System.Threading.Tasks.dll',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\pythonnet\\runtime\\System.Threading.Tasks.dll',
+   'BINARY'),
+  ('pythonnet\\runtime\\System.Threading.Thread.dll',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\pythonnet\\runtime\\System.Threading.Thread.dll',
+   'BINARY'),
+  ('pythonnet\\runtime\\System.Threading.ThreadPool.dll',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\pythonnet\\runtime\\System.Threading.ThreadPool.dll',
+   'BINARY'),
+  ('pythonnet\\runtime\\System.Threading.Timer.dll',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\pythonnet\\runtime\\System.Threading.Timer.dll',
+   'BINARY'),
+  ('pythonnet\\runtime\\System.Threading.dll',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\pythonnet\\runtime\\System.Threading.dll',
+   'BINARY'),
+  ('pythonnet\\runtime\\System.ValueTuple.dll',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\pythonnet\\runtime\\System.ValueTuple.dll',
+   'BINARY'),
+  ('pythonnet\\runtime\\System.Xml.ReaderWriter.dll',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\pythonnet\\runtime\\System.Xml.ReaderWriter.dll',
+   'BINARY'),
+  ('pythonnet\\runtime\\System.Xml.XDocument.dll',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\pythonnet\\runtime\\System.Xml.XDocument.dll',
+   'BINARY'),
+  ('pythonnet\\runtime\\System.Xml.XPath.XDocument.dll',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\pythonnet\\runtime\\System.Xml.XPath.XDocument.dll',
+   'BINARY'),
+  ('pythonnet\\runtime\\System.Xml.XPath.dll',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\pythonnet\\runtime\\System.Xml.XPath.dll',
+   'BINARY'),
+  ('pythonnet\\runtime\\System.Xml.XmlDocument.dll',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\pythonnet\\runtime\\System.Xml.XmlDocument.dll',
+   'BINARY'),
+  ('pythonnet\\runtime\\System.Xml.XmlSerializer.dll',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\pythonnet\\runtime\\System.Xml.XmlSerializer.dll',
+   'BINARY'),
+  ('pythonnet\\runtime\\netstandard.dll',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\pythonnet\\runtime\\netstandard.dll',
+   'BINARY'),
+  ('rapidfuzz\\_feature_detector_cpp.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\rapidfuzz\\_feature_detector_cpp.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('rapidfuzz\\distance\\_initialize_cpp.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\rapidfuzz\\distance\\_initialize_cpp.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('rapidfuzz\\distance\\metrics_cpp.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\rapidfuzz\\distance\\metrics_cpp.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('rapidfuzz\\distance\\metrics_cpp_avx2.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\rapidfuzz\\distance\\metrics_cpp_avx2.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('rapidfuzz\\fuzz_cpp.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\rapidfuzz\\fuzz_cpp.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('rapidfuzz\\fuzz_cpp_avx2.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\rapidfuzz\\fuzz_cpp_avx2.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('rapidfuzz\\process_cpp_impl.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\rapidfuzz\\process_cpp_impl.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('rapidfuzz\\utils_cpp.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\rapidfuzz\\utils_cpp.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('scipy.libs\\libscipy_openblas-197ee2fc9b4d071f7e048078cac74115.dll',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\scipy.libs\\libscipy_openblas-197ee2fc9b4d071f7e048078cac74115.dll',
+   'BINARY'),
+  ('scipy\\_cyutility.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\scipy\\_cyutility.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('scipy\\_lib\\_ccallback_c.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\scipy\\_lib\\_ccallback_c.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('scipy\\_lib\\_fpumode.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\scipy\\_lib\\_fpumode.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('scipy\\_lib\\_uarray\\_uarray.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\scipy\\_lib\\_uarray\\_uarray.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('scipy\\_lib\\messagestream.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\scipy\\_lib\\messagestream.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('scipy\\cluster\\hierarchy\\_hierarchy.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\scipy\\cluster\\hierarchy\\_hierarchy.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('scipy\\cluster\\hierarchy\\_optimal_leaf_ordering.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\scipy\\cluster\\hierarchy\\_optimal_leaf_ordering.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('scipy\\cluster\\vq\\_vq.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\scipy\\cluster\\vq\\_vq.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('scipy\\fft\\_duccfft\\pyduccfft.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\scipy\\fft\\_duccfft\\pyduccfft.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('scipy\\integrate\\_dop.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\scipy\\integrate\\_dop.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('scipy\\integrate\\_odepack.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\scipy\\integrate\\_odepack.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('scipy\\integrate\\_quadpack.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\scipy\\integrate\\_quadpack.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('scipy\\integrate\\_vode.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\scipy\\integrate\\_vode.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('scipy\\interpolate\\_dierckx.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\scipy\\interpolate\\_dierckx.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('scipy\\interpolate\\_fitpack.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\scipy\\interpolate\\_fitpack.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('scipy\\interpolate\\_interpnd.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\scipy\\interpolate\\_interpnd.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('scipy\\interpolate\\_ppoly.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\scipy\\interpolate\\_ppoly.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('scipy\\interpolate\\_rbfinterp_pythran.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\scipy\\interpolate\\_rbfinterp_pythran.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('scipy\\interpolate\\_rgi_cython.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\scipy\\interpolate\\_rgi_cython.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('scipy\\linalg\\_batched_linalg.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\scipy\\linalg\\_batched_linalg.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('scipy\\linalg\\_cythonized_array_utils.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\scipy\\linalg\\_cythonized_array_utils.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('scipy\\linalg\\_decomp_interpolative.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\scipy\\linalg\\_decomp_interpolative.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('scipy\\linalg\\_decomp_update.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\scipy\\linalg\\_decomp_update.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('scipy\\linalg\\_fblas.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\scipy\\linalg\\_fblas.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('scipy\\linalg\\_flapack.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\scipy\\linalg\\_flapack.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('scipy\\linalg\\_internal_matfuncs.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\scipy\\linalg\\_internal_matfuncs.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('scipy\\linalg\\_linalg_pythran.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\scipy\\linalg\\_linalg_pythran.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('scipy\\linalg\\_matfuncs_sqrtm_triu.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\scipy\\linalg\\_matfuncs_sqrtm_triu.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('scipy\\linalg\\_solve_toeplitz.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\scipy\\linalg\\_solve_toeplitz.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('scipy\\linalg\\cython_blas.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\scipy\\linalg\\cython_blas.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('scipy\\linalg\\cython_lapack.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\scipy\\linalg\\cython_lapack.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('scipy\\ndimage\\_nd_image.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\scipy\\ndimage\\_nd_image.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('scipy\\ndimage\\_ni_label.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\scipy\\ndimage\\_ni_label.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('scipy\\ndimage\\_rank_filter_1d.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\scipy\\ndimage\\_rank_filter_1d.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('scipy\\optimize\\_bglu_dense.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\scipy\\optimize\\_bglu_dense.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('scipy\\optimize\\_direct.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\scipy\\optimize\\_direct.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('scipy\\optimize\\_group_columns.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\scipy\\optimize\\_group_columns.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('scipy\\optimize\\_highspy\\_core.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\scipy\\optimize\\_highspy\\_core.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('scipy\\optimize\\_highspy\\_highs_options.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\scipy\\optimize\\_highspy\\_highs_options.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('scipy\\optimize\\_lbfgsb.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\scipy\\optimize\\_lbfgsb.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('scipy\\optimize\\_lsap.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\scipy\\optimize\\_lsap.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('scipy\\optimize\\_lsq\\givens_elimination.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\scipy\\optimize\\_lsq\\givens_elimination.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('scipy\\optimize\\_minpack.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\scipy\\optimize\\_minpack.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('scipy\\optimize\\_moduleTNC.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\scipy\\optimize\\_moduleTNC.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('scipy\\optimize\\_pava_pybind.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\scipy\\optimize\\_pava_pybind.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('scipy\\optimize\\_slsqplib.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\scipy\\optimize\\_slsqplib.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('scipy\\optimize\\_trlib\\_trlib.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\scipy\\optimize\\_trlib\\_trlib.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('scipy\\optimize\\_zeros.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\scipy\\optimize\\_zeros.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('scipy\\sparse\\_csparsetools.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\scipy\\sparse\\_csparsetools.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('scipy\\sparse\\_sparsetools.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\scipy\\sparse\\_sparsetools.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('scipy\\sparse\\csgraph\\_flow.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\scipy\\sparse\\csgraph\\_flow.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('scipy\\sparse\\csgraph\\_matching.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\scipy\\sparse\\csgraph\\_matching.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('scipy\\sparse\\csgraph\\_min_spanning_tree.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\scipy\\sparse\\csgraph\\_min_spanning_tree.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('scipy\\sparse\\csgraph\\_reordering.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\scipy\\sparse\\csgraph\\_reordering.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('scipy\\sparse\\csgraph\\_shortest_path.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\scipy\\sparse\\csgraph\\_shortest_path.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('scipy\\sparse\\csgraph\\_tools.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\scipy\\sparse\\csgraph\\_tools.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('scipy\\sparse\\csgraph\\_traversal.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\scipy\\sparse\\csgraph\\_traversal.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('scipy\\sparse\\linalg\\_dsolve\\_superlu.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\scipy\\sparse\\linalg\\_dsolve\\_superlu.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('scipy\\sparse\\linalg\\_eigen\\arpack\\_arpacklib.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\scipy\\sparse\\linalg\\_eigen\\arpack\\_arpacklib.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('scipy\\sparse\\linalg\\_propack.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\scipy\\sparse\\linalg\\_propack.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('scipy\\spatial\\_ckdtree.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\scipy\\spatial\\_ckdtree.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('scipy\\spatial\\_distance_pybind.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\scipy\\spatial\\_distance_pybind.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('scipy\\spatial\\_distance_wrap.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\scipy\\spatial\\_distance_wrap.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('scipy\\spatial\\_hausdorff.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\scipy\\spatial\\_hausdorff.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('scipy\\spatial\\_qhull.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\scipy\\spatial\\_qhull.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('scipy\\spatial\\_voronoi.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\scipy\\spatial\\_voronoi.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('scipy\\spatial\\transform\\_rigid_transform_cy.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\scipy\\spatial\\transform\\_rigid_transform_cy.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('scipy\\spatial\\transform\\_rotation_cy.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\scipy\\spatial\\transform\\_rotation_cy.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('scipy\\special\\_comb.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\scipy\\special\\_comb.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('scipy\\special\\_ellip_harm_2.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\scipy\\special\\_ellip_harm_2.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('scipy\\special\\_gufuncs.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\scipy\\special\\_gufuncs.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('scipy\\special\\_specfun.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\scipy\\special\\_specfun.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('scipy\\special\\_special_ufuncs.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\scipy\\special\\_special_ufuncs.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('scipy\\special\\_ufuncs.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\scipy\\special\\_ufuncs.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('scipy\\special\\_ufuncs_cxx.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\scipy\\special\\_ufuncs_cxx.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('scipy\\special\\cython_special.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\scipy\\special\\cython_special.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('scipy\\stats\\_ansari_swilk_statistics.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\scipy\\stats\\_ansari_swilk_statistics.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('scipy\\stats\\_biasedurn.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\scipy\\stats\\_biasedurn.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('scipy\\stats\\_levy_stable\\levyst.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\scipy\\stats\\_levy_stable\\levyst.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('scipy\\stats\\_qmc_cy.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\scipy\\stats\\_qmc_cy.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('scipy\\stats\\_qmvnt_cy.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\scipy\\stats\\_qmvnt_cy.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('scipy\\stats\\_rcont\\rcont.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\scipy\\stats\\_rcont\\rcont.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('scipy\\stats\\_sobol.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\scipy\\stats\\_sobol.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('scipy\\stats\\_stats.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\scipy\\stats\\_stats.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('scipy\\stats\\_stats_pythran.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\scipy\\stats\\_stats_pythran.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('select.pyd', 'D:\\anaconda3\\DLLs\\select.pyd', 'EXTENSION'),
+  ('setuptools\\_vendor\\jaraco\\text\\Lorem ipsum.txt',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\setuptools\\_vendor\\jaraco\\text\\Lorem '
+   'ipsum.txt',
+   'DATA'),
+  ('sklearn\\.libs\\msvcp140.dll',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\.libs\\msvcp140.dll',
+   'BINARY'),
+  ('sklearn\\.libs\\vcomp140.dll',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\.libs\\vcomp140.dll',
+   'BINARY'),
+  ('sklearn\\__check_build\\_check_build.cp313-win_amd64.lib',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\__check_build\\_check_build.cp313-win_amd64.lib',
+   'DATA'),
+  ('sklearn\\__check_build\\_check_build.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\__check_build\\_check_build.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('sklearn\\__check_build\\_check_build.pyx',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\__check_build\\_check_build.pyx',
+   'DATA'),
+  ('sklearn\\__check_build\\meson.build',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\__check_build\\meson.build',
+   'DATA'),
+  ('sklearn\\_cyutility.cp313-win_amd64.lib',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\_cyutility.cp313-win_amd64.lib',
+   'DATA'),
+  ('sklearn\\_cyutility.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\_cyutility.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('sklearn\\_isotonic.cp313-win_amd64.lib',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\_isotonic.cp313-win_amd64.lib',
+   'DATA'),
+  ('sklearn\\_isotonic.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\_isotonic.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('sklearn\\_isotonic.pyx',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\_isotonic.pyx',
+   'DATA'),
+  ('sklearn\\_loss\\_loss.cp313-win_amd64.lib',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\_loss\\_loss.cp313-win_amd64.lib',
+   'DATA'),
+  ('sklearn\\_loss\\_loss.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\_loss\\_loss.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('sklearn\\_loss\\_loss.pxd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\_loss\\_loss.pxd',
+   'DATA'),
+  ('sklearn\\_loss\\_loss.pyx.tp',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\_loss\\_loss.pyx.tp',
+   'DATA'),
+  ('sklearn\\_loss\\meson.build',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\_loss\\meson.build',
+   'DATA'),
+  ('sklearn\\cluster\\_dbscan_inner.cp313-win_amd64.lib',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\cluster\\_dbscan_inner.cp313-win_amd64.lib',
+   'DATA'),
+  ('sklearn\\cluster\\_dbscan_inner.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\cluster\\_dbscan_inner.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('sklearn\\cluster\\_dbscan_inner.pyx',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\cluster\\_dbscan_inner.pyx',
+   'DATA'),
+  ('sklearn\\cluster\\_hdbscan\\_linkage.cp313-win_amd64.lib',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\cluster\\_hdbscan\\_linkage.cp313-win_amd64.lib',
+   'DATA'),
+  ('sklearn\\cluster\\_hdbscan\\_linkage.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\cluster\\_hdbscan\\_linkage.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('sklearn\\cluster\\_hdbscan\\_linkage.pyx',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\cluster\\_hdbscan\\_linkage.pyx',
+   'DATA'),
+  ('sklearn\\cluster\\_hdbscan\\_reachability.cp313-win_amd64.lib',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\cluster\\_hdbscan\\_reachability.cp313-win_amd64.lib',
+   'DATA'),
+  ('sklearn\\cluster\\_hdbscan\\_reachability.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\cluster\\_hdbscan\\_reachability.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('sklearn\\cluster\\_hdbscan\\_reachability.pyx',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\cluster\\_hdbscan\\_reachability.pyx',
+   'DATA'),
+  ('sklearn\\cluster\\_hdbscan\\_tree.cp313-win_amd64.lib',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\cluster\\_hdbscan\\_tree.cp313-win_amd64.lib',
+   'DATA'),
+  ('sklearn\\cluster\\_hdbscan\\_tree.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\cluster\\_hdbscan\\_tree.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('sklearn\\cluster\\_hdbscan\\_tree.pxd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\cluster\\_hdbscan\\_tree.pxd',
+   'DATA'),
+  ('sklearn\\cluster\\_hdbscan\\_tree.pyx',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\cluster\\_hdbscan\\_tree.pyx',
+   'DATA'),
+  ('sklearn\\cluster\\_hdbscan\\meson.build',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\cluster\\_hdbscan\\meson.build',
+   'DATA'),
+  ('sklearn\\cluster\\_hierarchical_fast.cp313-win_amd64.lib',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\cluster\\_hierarchical_fast.cp313-win_amd64.lib',
+   'DATA'),
+  ('sklearn\\cluster\\_hierarchical_fast.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\cluster\\_hierarchical_fast.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('sklearn\\cluster\\_hierarchical_fast.pxd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\cluster\\_hierarchical_fast.pxd',
+   'DATA'),
+  ('sklearn\\cluster\\_hierarchical_fast.pyx',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\cluster\\_hierarchical_fast.pyx',
+   'DATA'),
+  ('sklearn\\cluster\\_k_means_common.cp313-win_amd64.lib',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\cluster\\_k_means_common.cp313-win_amd64.lib',
+   'DATA'),
+  ('sklearn\\cluster\\_k_means_common.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\cluster\\_k_means_common.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('sklearn\\cluster\\_k_means_common.pxd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\cluster\\_k_means_common.pxd',
+   'DATA'),
+  ('sklearn\\cluster\\_k_means_common.pyx',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\cluster\\_k_means_common.pyx',
+   'DATA'),
+  ('sklearn\\cluster\\_k_means_elkan.cp313-win_amd64.lib',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\cluster\\_k_means_elkan.cp313-win_amd64.lib',
+   'DATA'),
+  ('sklearn\\cluster\\_k_means_elkan.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\cluster\\_k_means_elkan.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('sklearn\\cluster\\_k_means_elkan.pyx',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\cluster\\_k_means_elkan.pyx',
+   'DATA'),
+  ('sklearn\\cluster\\_k_means_lloyd.cp313-win_amd64.lib',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\cluster\\_k_means_lloyd.cp313-win_amd64.lib',
+   'DATA'),
+  ('sklearn\\cluster\\_k_means_lloyd.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\cluster\\_k_means_lloyd.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('sklearn\\cluster\\_k_means_lloyd.pyx',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\cluster\\_k_means_lloyd.pyx',
+   'DATA'),
+  ('sklearn\\cluster\\_k_means_minibatch.cp313-win_amd64.lib',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\cluster\\_k_means_minibatch.cp313-win_amd64.lib',
+   'DATA'),
+  ('sklearn\\cluster\\_k_means_minibatch.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\cluster\\_k_means_minibatch.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('sklearn\\cluster\\_k_means_minibatch.pyx',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\cluster\\_k_means_minibatch.pyx',
+   'DATA'),
+  ('sklearn\\cluster\\meson.build',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\cluster\\meson.build',
+   'DATA'),
+  ('sklearn\\datasets\\_svmlight_format_fast.cp313-win_amd64.lib',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\datasets\\_svmlight_format_fast.cp313-win_amd64.lib',
+   'DATA'),
+  ('sklearn\\datasets\\_svmlight_format_fast.pyx',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\datasets\\_svmlight_format_fast.pyx',
+   'DATA'),
+  ('sklearn\\datasets\\data\\breast_cancer.csv',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\datasets\\data\\breast_cancer.csv',
+   'DATA'),
+  ('sklearn\\datasets\\data\\diabetes_data_raw.csv.gz',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\datasets\\data\\diabetes_data_raw.csv.gz',
+   'DATA'),
+  ('sklearn\\datasets\\data\\diabetes_target.csv.gz',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\datasets\\data\\diabetes_target.csv.gz',
+   'DATA'),
+  ('sklearn\\datasets\\data\\digits.csv.gz',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\datasets\\data\\digits.csv.gz',
+   'DATA'),
+  ('sklearn\\datasets\\data\\iris.csv',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\datasets\\data\\iris.csv',
+   'DATA'),
+  ('sklearn\\datasets\\data\\linnerud_exercise.csv',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\datasets\\data\\linnerud_exercise.csv',
+   'DATA'),
+  ('sklearn\\datasets\\data\\linnerud_physiological.csv',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\datasets\\data\\linnerud_physiological.csv',
+   'DATA'),
+  ('sklearn\\datasets\\data\\wine_data.csv',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\datasets\\data\\wine_data.csv',
+   'DATA'),
+  ('sklearn\\datasets\\descr\\breast_cancer.rst',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\datasets\\descr\\breast_cancer.rst',
+   'DATA'),
+  ('sklearn\\datasets\\descr\\california_housing.rst',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\datasets\\descr\\california_housing.rst',
+   'DATA'),
+  ('sklearn\\datasets\\descr\\covtype.rst',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\datasets\\descr\\covtype.rst',
+   'DATA'),
+  ('sklearn\\datasets\\descr\\diabetes.rst',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\datasets\\descr\\diabetes.rst',
+   'DATA'),
+  ('sklearn\\datasets\\descr\\digits.rst',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\datasets\\descr\\digits.rst',
+   'DATA'),
+  ('sklearn\\datasets\\descr\\iris.rst',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\datasets\\descr\\iris.rst',
+   'DATA'),
+  ('sklearn\\datasets\\descr\\kddcup99.rst',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\datasets\\descr\\kddcup99.rst',
+   'DATA'),
+  ('sklearn\\datasets\\descr\\lfw.rst',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\datasets\\descr\\lfw.rst',
+   'DATA'),
+  ('sklearn\\datasets\\descr\\linnerud.rst',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\datasets\\descr\\linnerud.rst',
+   'DATA'),
+  ('sklearn\\datasets\\descr\\olivetti_faces.rst',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\datasets\\descr\\olivetti_faces.rst',
+   'DATA'),
+  ('sklearn\\datasets\\descr\\rcv1.rst',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\datasets\\descr\\rcv1.rst',
+   'DATA'),
+  ('sklearn\\datasets\\descr\\species_distributions.rst',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\datasets\\descr\\species_distributions.rst',
+   'DATA'),
+  ('sklearn\\datasets\\descr\\twenty_newsgroups.rst',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\datasets\\descr\\twenty_newsgroups.rst',
+   'DATA'),
+  ('sklearn\\datasets\\descr\\wine_data.rst',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\datasets\\descr\\wine_data.rst',
+   'DATA'),
+  ('sklearn\\datasets\\images\\README.txt',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\datasets\\images\\README.txt',
+   'DATA'),
+  ('sklearn\\datasets\\images\\china.jpg',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\datasets\\images\\china.jpg',
+   'DATA'),
+  ('sklearn\\datasets\\images\\flower.jpg',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\datasets\\images\\flower.jpg',
+   'DATA'),
+  ('sklearn\\datasets\\meson.build',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\datasets\\meson.build',
+   'DATA'),
+  ('sklearn\\datasets\\tests\\data\\openml\\id_1119\\api-v1-jd-1119.json.gz',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\datasets\\tests\\data\\openml\\id_1119\\api-v1-jd-1119.json.gz',
+   'DATA'),
+  ('sklearn\\datasets\\tests\\data\\openml\\id_1119\\api-v1-jdf-1119.json.gz',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\datasets\\tests\\data\\openml\\id_1119\\api-v1-jdf-1119.json.gz',
+   'DATA'),
+  ('sklearn\\datasets\\tests\\data\\openml\\id_1119\\api-v1-jdl-dn-adult-census-l-2-dv-1.json.gz',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\datasets\\tests\\data\\openml\\id_1119\\api-v1-jdl-dn-adult-census-l-2-dv-1.json.gz',
+   'DATA'),
+  ('sklearn\\datasets\\tests\\data\\openml\\id_1119\\api-v1-jdl-dn-adult-census-l-2-s-act-.json.gz',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\datasets\\tests\\data\\openml\\id_1119\\api-v1-jdl-dn-adult-census-l-2-s-act-.json.gz',
+   'DATA'),
+  ('sklearn\\datasets\\tests\\data\\openml\\id_1119\\api-v1-jdq-1119.json.gz',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\datasets\\tests\\data\\openml\\id_1119\\api-v1-jdq-1119.json.gz',
+   'DATA'),
+  ('sklearn\\datasets\\tests\\data\\openml\\id_1119\\data-v1-dl-54002.arff.gz',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\datasets\\tests\\data\\openml\\id_1119\\data-v1-dl-54002.arff.gz',
+   'DATA'),
+  ('sklearn\\datasets\\tests\\data\\openml\\id_1590\\api-v1-jd-1590.json.gz',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\datasets\\tests\\data\\openml\\id_1590\\api-v1-jd-1590.json.gz',
+   'DATA'),
+  ('sklearn\\datasets\\tests\\data\\openml\\id_1590\\api-v1-jdf-1590.json.gz',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\datasets\\tests\\data\\openml\\id_1590\\api-v1-jdf-1590.json.gz',
+   'DATA'),
+  ('sklearn\\datasets\\tests\\data\\openml\\id_1590\\api-v1-jdq-1590.json.gz',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\datasets\\tests\\data\\openml\\id_1590\\api-v1-jdq-1590.json.gz',
+   'DATA'),
+  ('sklearn\\datasets\\tests\\data\\openml\\id_1590\\data-v1-dl-1595261.arff.gz',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\datasets\\tests\\data\\openml\\id_1590\\data-v1-dl-1595261.arff.gz',
+   'DATA'),
+  ('sklearn\\datasets\\tests\\data\\openml\\id_1\\api-v1-jd-1.json.gz',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\datasets\\tests\\data\\openml\\id_1\\api-v1-jd-1.json.gz',
+   'DATA'),
+  ('sklearn\\datasets\\tests\\data\\openml\\id_1\\api-v1-jdf-1.json.gz',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\datasets\\tests\\data\\openml\\id_1\\api-v1-jdf-1.json.gz',
+   'DATA'),
+  ('sklearn\\datasets\\tests\\data\\openml\\id_1\\api-v1-jdq-1.json.gz',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\datasets\\tests\\data\\openml\\id_1\\api-v1-jdq-1.json.gz',
+   'DATA'),
+  ('sklearn\\datasets\\tests\\data\\openml\\id_1\\data-v1-dl-1.arff.gz',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\datasets\\tests\\data\\openml\\id_1\\data-v1-dl-1.arff.gz',
+   'DATA'),
+  ('sklearn\\datasets\\tests\\data\\openml\\id_292\\api-v1-jd-292.json.gz',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\datasets\\tests\\data\\openml\\id_292\\api-v1-jd-292.json.gz',
+   'DATA'),
+  ('sklearn\\datasets\\tests\\data\\openml\\id_292\\api-v1-jd-40981.json.gz',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\datasets\\tests\\data\\openml\\id_292\\api-v1-jd-40981.json.gz',
+   'DATA'),
+  ('sklearn\\datasets\\tests\\data\\openml\\id_292\\api-v1-jdf-292.json.gz',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\datasets\\tests\\data\\openml\\id_292\\api-v1-jdf-292.json.gz',
+   'DATA'),
+  ('sklearn\\datasets\\tests\\data\\openml\\id_292\\api-v1-jdf-40981.json.gz',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\datasets\\tests\\data\\openml\\id_292\\api-v1-jdf-40981.json.gz',
+   'DATA'),
+  ('sklearn\\datasets\\tests\\data\\openml\\id_292\\api-v1-jdl-dn-australian-l-2-dv-1-s-dact.json.gz',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\datasets\\tests\\data\\openml\\id_292\\api-v1-jdl-dn-australian-l-2-dv-1-s-dact.json.gz',
+   'DATA'),
+  ('sklearn\\datasets\\tests\\data\\openml\\id_292\\api-v1-jdl-dn-australian-l-2-dv-1.json.gz',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\datasets\\tests\\data\\openml\\id_292\\api-v1-jdl-dn-australian-l-2-dv-1.json.gz',
+   'DATA'),
+  ('sklearn\\datasets\\tests\\data\\openml\\id_292\\api-v1-jdl-dn-australian-l-2-s-act-.json.gz',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\datasets\\tests\\data\\openml\\id_292\\api-v1-jdl-dn-australian-l-2-s-act-.json.gz',
+   'DATA'),
+  ('sklearn\\datasets\\tests\\data\\openml\\id_292\\data-v1-dl-49822.arff.gz',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\datasets\\tests\\data\\openml\\id_292\\data-v1-dl-49822.arff.gz',
+   'DATA'),
+  ('sklearn\\datasets\\tests\\data\\openml\\id_2\\api-v1-jd-2.json.gz',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\datasets\\tests\\data\\openml\\id_2\\api-v1-jd-2.json.gz',
+   'DATA'),
+  ('sklearn\\datasets\\tests\\data\\openml\\id_2\\api-v1-jdf-2.json.gz',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\datasets\\tests\\data\\openml\\id_2\\api-v1-jdf-2.json.gz',
+   'DATA'),
+  ('sklearn\\datasets\\tests\\data\\openml\\id_2\\api-v1-jdl-dn-anneal-l-2-dv-1.json.gz',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\datasets\\tests\\data\\openml\\id_2\\api-v1-jdl-dn-anneal-l-2-dv-1.json.gz',
+   'DATA'),
+  ('sklearn\\datasets\\tests\\data\\openml\\id_2\\api-v1-jdl-dn-anneal-l-2-s-act-.json.gz',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\datasets\\tests\\data\\openml\\id_2\\api-v1-jdl-dn-anneal-l-2-s-act-.json.gz',
+   'DATA'),
+  ('sklearn\\datasets\\tests\\data\\openml\\id_2\\api-v1-jdq-2.json.gz',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\datasets\\tests\\data\\openml\\id_2\\api-v1-jdq-2.json.gz',
+   'DATA'),
+  ('sklearn\\datasets\\tests\\data\\openml\\id_2\\data-v1-dl-1666876.arff.gz',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\datasets\\tests\\data\\openml\\id_2\\data-v1-dl-1666876.arff.gz',
+   'DATA'),
+  ('sklearn\\datasets\\tests\\data\\openml\\id_3\\api-v1-jd-3.json.gz',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\datasets\\tests\\data\\openml\\id_3\\api-v1-jd-3.json.gz',
+   'DATA'),
+  ('sklearn\\datasets\\tests\\data\\openml\\id_3\\api-v1-jdf-3.json.gz',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\datasets\\tests\\data\\openml\\id_3\\api-v1-jdf-3.json.gz',
+   'DATA'),
+  ('sklearn\\datasets\\tests\\data\\openml\\id_3\\api-v1-jdq-3.json.gz',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\datasets\\tests\\data\\openml\\id_3\\api-v1-jdq-3.json.gz',
+   'DATA'),
+  ('sklearn\\datasets\\tests\\data\\openml\\id_3\\data-v1-dl-3.arff.gz',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\datasets\\tests\\data\\openml\\id_3\\data-v1-dl-3.arff.gz',
+   'DATA'),
+  ('sklearn\\datasets\\tests\\data\\openml\\id_40589\\api-v1-jd-40589.json.gz',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\datasets\\tests\\data\\openml\\id_40589\\api-v1-jd-40589.json.gz',
+   'DATA'),
+  ('sklearn\\datasets\\tests\\data\\openml\\id_40589\\api-v1-jdf-40589.json.gz',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\datasets\\tests\\data\\openml\\id_40589\\api-v1-jdf-40589.json.gz',
+   'DATA'),
+  ('sklearn\\datasets\\tests\\data\\openml\\id_40589\\api-v1-jdl-dn-emotions-l-2-dv-3.json.gz',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\datasets\\tests\\data\\openml\\id_40589\\api-v1-jdl-dn-emotions-l-2-dv-3.json.gz',
+   'DATA'),
+  ('sklearn\\datasets\\tests\\data\\openml\\id_40589\\api-v1-jdl-dn-emotions-l-2-s-act-.json.gz',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\datasets\\tests\\data\\openml\\id_40589\\api-v1-jdl-dn-emotions-l-2-s-act-.json.gz',
+   'DATA'),
+  ('sklearn\\datasets\\tests\\data\\openml\\id_40589\\api-v1-jdq-40589.json.gz',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\datasets\\tests\\data\\openml\\id_40589\\api-v1-jdq-40589.json.gz',
+   'DATA'),
+  ('sklearn\\datasets\\tests\\data\\openml\\id_40589\\data-v1-dl-4644182.arff.gz',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\datasets\\tests\\data\\openml\\id_40589\\data-v1-dl-4644182.arff.gz',
+   'DATA'),
+  ('sklearn\\datasets\\tests\\data\\openml\\id_40675\\api-v1-jd-40675.json.gz',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\datasets\\tests\\data\\openml\\id_40675\\api-v1-jd-40675.json.gz',
+   'DATA'),
+  ('sklearn\\datasets\\tests\\data\\openml\\id_40675\\api-v1-jdf-40675.json.gz',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\datasets\\tests\\data\\openml\\id_40675\\api-v1-jdf-40675.json.gz',
+   'DATA'),
+  ('sklearn\\datasets\\tests\\data\\openml\\id_40675\\api-v1-jdl-dn-glass2-l-2-dv-1-s-dact.json.gz',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\datasets\\tests\\data\\openml\\id_40675\\api-v1-jdl-dn-glass2-l-2-dv-1-s-dact.json.gz',
+   'DATA'),
+  ('sklearn\\datasets\\tests\\data\\openml\\id_40675\\api-v1-jdl-dn-glass2-l-2-dv-1.json.gz',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\datasets\\tests\\data\\openml\\id_40675\\api-v1-jdl-dn-glass2-l-2-dv-1.json.gz',
+   'DATA'),
+  ('sklearn\\datasets\\tests\\data\\openml\\id_40675\\api-v1-jdl-dn-glass2-l-2-s-act-.json.gz',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\datasets\\tests\\data\\openml\\id_40675\\api-v1-jdl-dn-glass2-l-2-s-act-.json.gz',
+   'DATA'),
+  ('sklearn\\datasets\\tests\\data\\openml\\id_40675\\api-v1-jdq-40675.json.gz',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\datasets\\tests\\data\\openml\\id_40675\\api-v1-jdq-40675.json.gz',
+   'DATA'),
+  ('sklearn\\datasets\\tests\\data\\openml\\id_40675\\data-v1-dl-4965250.arff.gz',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\datasets\\tests\\data\\openml\\id_40675\\data-v1-dl-4965250.arff.gz',
+   'DATA'),
+  ('sklearn\\datasets\\tests\\data\\openml\\id_40945\\api-v1-jd-40945.json.gz',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\datasets\\tests\\data\\openml\\id_40945\\api-v1-jd-40945.json.gz',
+   'DATA'),
+  ('sklearn\\datasets\\tests\\data\\openml\\id_40945\\api-v1-jdf-40945.json.gz',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\datasets\\tests\\data\\openml\\id_40945\\api-v1-jdf-40945.json.gz',
+   'DATA'),
+  ('sklearn\\datasets\\tests\\data\\openml\\id_40945\\api-v1-jdq-40945.json.gz',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\datasets\\tests\\data\\openml\\id_40945\\api-v1-jdq-40945.json.gz',
+   'DATA'),
+  ('sklearn\\datasets\\tests\\data\\openml\\id_40945\\data-v1-dl-16826755.arff.gz',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\datasets\\tests\\data\\openml\\id_40945\\data-v1-dl-16826755.arff.gz',
+   'DATA'),
+  ('sklearn\\datasets\\tests\\data\\openml\\id_40966\\api-v1-jd-40966.json.gz',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\datasets\\tests\\data\\openml\\id_40966\\api-v1-jd-40966.json.gz',
+   'DATA'),
+  ('sklearn\\datasets\\tests\\data\\openml\\id_40966\\api-v1-jdf-40966.json.gz',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\datasets\\tests\\data\\openml\\id_40966\\api-v1-jdf-40966.json.gz',
+   'DATA'),
+  ('sklearn\\datasets\\tests\\data\\openml\\id_40966\\api-v1-jdl-dn-miceprotein-l-2-dv-4.json.gz',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\datasets\\tests\\data\\openml\\id_40966\\api-v1-jdl-dn-miceprotein-l-2-dv-4.json.gz',
+   'DATA'),
+  ('sklearn\\datasets\\tests\\data\\openml\\id_40966\\api-v1-jdl-dn-miceprotein-l-2-s-act-.json.gz',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\datasets\\tests\\data\\openml\\id_40966\\api-v1-jdl-dn-miceprotein-l-2-s-act-.json.gz',
+   'DATA'),
+  ('sklearn\\datasets\\tests\\data\\openml\\id_40966\\api-v1-jdq-40966.json.gz',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\datasets\\tests\\data\\openml\\id_40966\\api-v1-jdq-40966.json.gz',
+   'DATA'),
+  ('sklearn\\datasets\\tests\\data\\openml\\id_40966\\data-v1-dl-17928620.arff.gz',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\datasets\\tests\\data\\openml\\id_40966\\data-v1-dl-17928620.arff.gz',
+   'DATA'),
+  ('sklearn\\datasets\\tests\\data\\openml\\id_42074\\api-v1-jd-42074.json.gz',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\datasets\\tests\\data\\openml\\id_42074\\api-v1-jd-42074.json.gz',
+   'DATA'),
+  ('sklearn\\datasets\\tests\\data\\openml\\id_42074\\api-v1-jdf-42074.json.gz',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\datasets\\tests\\data\\openml\\id_42074\\api-v1-jdf-42074.json.gz',
+   'DATA'),
+  ('sklearn\\datasets\\tests\\data\\openml\\id_42074\\api-v1-jdq-42074.json.gz',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\datasets\\tests\\data\\openml\\id_42074\\api-v1-jdq-42074.json.gz',
+   'DATA'),
+  ('sklearn\\datasets\\tests\\data\\openml\\id_42074\\data-v1-dl-21552912.arff.gz',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\datasets\\tests\\data\\openml\\id_42074\\data-v1-dl-21552912.arff.gz',
+   'DATA'),
+  ('sklearn\\datasets\\tests\\data\\openml\\id_42585\\api-v1-jd-42585.json.gz',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\datasets\\tests\\data\\openml\\id_42585\\api-v1-jd-42585.json.gz',
+   'DATA'),
+  ('sklearn\\datasets\\tests\\data\\openml\\id_42585\\api-v1-jdf-42585.json.gz',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\datasets\\tests\\data\\openml\\id_42585\\api-v1-jdf-42585.json.gz',
+   'DATA'),
+  ('sklearn\\datasets\\tests\\data\\openml\\id_42585\\api-v1-jdq-42585.json.gz',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\datasets\\tests\\data\\openml\\id_42585\\api-v1-jdq-42585.json.gz',
+   'DATA'),
+  ('sklearn\\datasets\\tests\\data\\openml\\id_42585\\data-v1-dl-21854866.arff.gz',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\datasets\\tests\\data\\openml\\id_42585\\data-v1-dl-21854866.arff.gz',
+   'DATA'),
+  ('sklearn\\datasets\\tests\\data\\openml\\id_561\\api-v1-jd-561.json.gz',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\datasets\\tests\\data\\openml\\id_561\\api-v1-jd-561.json.gz',
+   'DATA'),
+  ('sklearn\\datasets\\tests\\data\\openml\\id_561\\api-v1-jdf-561.json.gz',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\datasets\\tests\\data\\openml\\id_561\\api-v1-jdf-561.json.gz',
+   'DATA'),
+  ('sklearn\\datasets\\tests\\data\\openml\\id_561\\api-v1-jdl-dn-cpu-l-2-dv-1.json.gz',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\datasets\\tests\\data\\openml\\id_561\\api-v1-jdl-dn-cpu-l-2-dv-1.json.gz',
+   'DATA'),
+  ('sklearn\\datasets\\tests\\data\\openml\\id_561\\api-v1-jdl-dn-cpu-l-2-s-act-.json.gz',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\datasets\\tests\\data\\openml\\id_561\\api-v1-jdl-dn-cpu-l-2-s-act-.json.gz',
+   'DATA'),
+  ('sklearn\\datasets\\tests\\data\\openml\\id_561\\api-v1-jdq-561.json.gz',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\datasets\\tests\\data\\openml\\id_561\\api-v1-jdq-561.json.gz',
+   'DATA'),
+  ('sklearn\\datasets\\tests\\data\\openml\\id_561\\data-v1-dl-52739.arff.gz',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\datasets\\tests\\data\\openml\\id_561\\data-v1-dl-52739.arff.gz',
+   'DATA'),
+  ('sklearn\\datasets\\tests\\data\\openml\\id_61\\api-v1-jd-61.json.gz',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\datasets\\tests\\data\\openml\\id_61\\api-v1-jd-61.json.gz',
+   'DATA'),
+  ('sklearn\\datasets\\tests\\data\\openml\\id_61\\api-v1-jdf-61.json.gz',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\datasets\\tests\\data\\openml\\id_61\\api-v1-jdf-61.json.gz',
+   'DATA'),
+  ('sklearn\\datasets\\tests\\data\\openml\\id_61\\api-v1-jdl-dn-iris-l-2-dv-1.json.gz',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\datasets\\tests\\data\\openml\\id_61\\api-v1-jdl-dn-iris-l-2-dv-1.json.gz',
+   'DATA'),
+  ('sklearn\\datasets\\tests\\data\\openml\\id_61\\api-v1-jdl-dn-iris-l-2-s-act-.json.gz',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\datasets\\tests\\data\\openml\\id_61\\api-v1-jdl-dn-iris-l-2-s-act-.json.gz',
+   'DATA'),
+  ('sklearn\\datasets\\tests\\data\\openml\\id_61\\api-v1-jdq-61.json.gz',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\datasets\\tests\\data\\openml\\id_61\\api-v1-jdq-61.json.gz',
+   'DATA'),
+  ('sklearn\\datasets\\tests\\data\\openml\\id_61\\data-v1-dl-61.arff.gz',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\datasets\\tests\\data\\openml\\id_61\\data-v1-dl-61.arff.gz',
+   'DATA'),
+  ('sklearn\\datasets\\tests\\data\\openml\\id_62\\api-v1-jd-62.json.gz',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\datasets\\tests\\data\\openml\\id_62\\api-v1-jd-62.json.gz',
+   'DATA'),
+  ('sklearn\\datasets\\tests\\data\\openml\\id_62\\api-v1-jdf-62.json.gz',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\datasets\\tests\\data\\openml\\id_62\\api-v1-jdf-62.json.gz',
+   'DATA'),
+  ('sklearn\\datasets\\tests\\data\\openml\\id_62\\api-v1-jdq-62.json.gz',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\datasets\\tests\\data\\openml\\id_62\\api-v1-jdq-62.json.gz',
+   'DATA'),
+  ('sklearn\\datasets\\tests\\data\\openml\\id_62\\data-v1-dl-52352.arff.gz',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\datasets\\tests\\data\\openml\\id_62\\data-v1-dl-52352.arff.gz',
+   'DATA'),
+  ('sklearn\\datasets\\tests\\data\\svmlight_classification.txt',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\datasets\\tests\\data\\svmlight_classification.txt',
+   'DATA'),
+  ('sklearn\\datasets\\tests\\data\\svmlight_invalid.txt',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\datasets\\tests\\data\\svmlight_invalid.txt',
+   'DATA'),
+  ('sklearn\\datasets\\tests\\data\\svmlight_invalid_order.txt',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\datasets\\tests\\data\\svmlight_invalid_order.txt',
+   'DATA'),
+  ('sklearn\\datasets\\tests\\data\\svmlight_multilabel.txt',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\datasets\\tests\\data\\svmlight_multilabel.txt',
+   'DATA'),
+  ('sklearn\\decomposition\\_cdnmf_fast.cp313-win_amd64.lib',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\decomposition\\_cdnmf_fast.cp313-win_amd64.lib',
+   'DATA'),
+  ('sklearn\\decomposition\\_cdnmf_fast.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\decomposition\\_cdnmf_fast.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('sklearn\\decomposition\\_cdnmf_fast.pyx',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\decomposition\\_cdnmf_fast.pyx',
+   'DATA'),
+  ('sklearn\\decomposition\\_online_lda_fast.cp313-win_amd64.lib',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\decomposition\\_online_lda_fast.cp313-win_amd64.lib',
+   'DATA'),
+  ('sklearn\\decomposition\\_online_lda_fast.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\decomposition\\_online_lda_fast.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('sklearn\\decomposition\\_online_lda_fast.pyx',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\decomposition\\_online_lda_fast.pyx',
+   'DATA'),
+  ('sklearn\\decomposition\\meson.build',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\decomposition\\meson.build',
+   'DATA'),
+  ('sklearn\\ensemble\\_gradient_boosting.cp313-win_amd64.lib',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\ensemble\\_gradient_boosting.cp313-win_amd64.lib',
+   'DATA'),
+  ('sklearn\\ensemble\\_gradient_boosting.pyx',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\ensemble\\_gradient_boosting.pyx',
+   'DATA'),
+  ('sklearn\\ensemble\\_hist_gradient_boosting\\_binning.cp313-win_amd64.lib',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\ensemble\\_hist_gradient_boosting\\_binning.cp313-win_amd64.lib',
+   'DATA'),
+  ('sklearn\\ensemble\\_hist_gradient_boosting\\_binning.pyx',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\ensemble\\_hist_gradient_boosting\\_binning.pyx',
+   'DATA'),
+  ('sklearn\\ensemble\\_hist_gradient_boosting\\_gradient_boosting.cp313-win_amd64.lib',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\ensemble\\_hist_gradient_boosting\\_gradient_boosting.cp313-win_amd64.lib',
+   'DATA'),
+  ('sklearn\\ensemble\\_hist_gradient_boosting\\_gradient_boosting.pyx',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\ensemble\\_hist_gradient_boosting\\_gradient_boosting.pyx',
+   'DATA'),
+  ('sklearn\\ensemble\\_hist_gradient_boosting\\_predictor.cp313-win_amd64.lib',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\ensemble\\_hist_gradient_boosting\\_predictor.cp313-win_amd64.lib',
+   'DATA'),
+  ('sklearn\\ensemble\\_hist_gradient_boosting\\_predictor.pyx',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\ensemble\\_hist_gradient_boosting\\_predictor.pyx',
+   'DATA'),
+  ('sklearn\\ensemble\\_hist_gradient_boosting\\common.cp313-win_amd64.lib',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\ensemble\\_hist_gradient_boosting\\common.cp313-win_amd64.lib',
+   'DATA'),
+  ('sklearn\\ensemble\\_hist_gradient_boosting\\common.pxd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\ensemble\\_hist_gradient_boosting\\common.pxd',
+   'DATA'),
+  ('sklearn\\ensemble\\_hist_gradient_boosting\\common.pyx',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\ensemble\\_hist_gradient_boosting\\common.pyx',
+   'DATA'),
+  ('sklearn\\ensemble\\_hist_gradient_boosting\\histogram.cp313-win_amd64.lib',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\ensemble\\_hist_gradient_boosting\\histogram.cp313-win_amd64.lib',
+   'DATA'),
+  ('sklearn\\ensemble\\_hist_gradient_boosting\\histogram.pyx',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\ensemble\\_hist_gradient_boosting\\histogram.pyx',
+   'DATA'),
+  ('sklearn\\ensemble\\_hist_gradient_boosting\\meson.build',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\ensemble\\_hist_gradient_boosting\\meson.build',
+   'DATA'),
+  ('sklearn\\ensemble\\_hist_gradient_boosting\\splitting.cp313-win_amd64.lib',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\ensemble\\_hist_gradient_boosting\\splitting.cp313-win_amd64.lib',
+   'DATA'),
+  ('sklearn\\ensemble\\_hist_gradient_boosting\\splitting.pyx',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\ensemble\\_hist_gradient_boosting\\splitting.pyx',
+   'DATA'),
+  ('sklearn\\ensemble\\meson.build',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\ensemble\\meson.build',
+   'DATA'),
+  ('sklearn\\externals\\README',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\externals\\README',
+   'DATA'),
+  ('sklearn\\externals\\array_api_compat\\LICENSE',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\externals\\array_api_compat\\LICENSE',
+   'DATA'),
+  ('sklearn\\externals\\array_api_compat\\README.md',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\externals\\array_api_compat\\README.md',
+   'DATA'),
+  ('sklearn\\externals\\array_api_compat\\py.typed',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\externals\\array_api_compat\\py.typed',
+   'DATA'),
+  ('sklearn\\externals\\array_api_extra\\LICENSE',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\externals\\array_api_extra\\LICENSE',
+   'DATA'),
+  ('sklearn\\externals\\array_api_extra\\README.md',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\externals\\array_api_extra\\README.md',
+   'DATA'),
+  ('sklearn\\externals\\array_api_extra\\_lib\\_utils\\_compat.pyi',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\externals\\array_api_extra\\_lib\\_utils\\_compat.pyi',
+   'DATA'),
+  ('sklearn\\externals\\array_api_extra\\_lib\\_utils\\_typing.pyi',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\externals\\array_api_extra\\_lib\\_utils\\_typing.pyi',
+   'DATA'),
+  ('sklearn\\externals\\array_api_extra\\py.typed',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\externals\\array_api_extra\\py.typed',
+   'DATA'),
+  ('sklearn\\feature_extraction\\_hashing_fast.cp313-win_amd64.lib',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\feature_extraction\\_hashing_fast.cp313-win_amd64.lib',
+   'DATA'),
+  ('sklearn\\feature_extraction\\_hashing_fast.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\feature_extraction\\_hashing_fast.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('sklearn\\feature_extraction\\_hashing_fast.pyx',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\feature_extraction\\_hashing_fast.pyx',
+   'DATA'),
+  ('sklearn\\feature_extraction\\meson.build',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\feature_extraction\\meson.build',
+   'DATA'),
+  ('sklearn\\linear_model\\_cd_fast.cp313-win_amd64.lib',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\linear_model\\_cd_fast.cp313-win_amd64.lib',
+   'DATA'),
+  ('sklearn\\linear_model\\_cd_fast.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\linear_model\\_cd_fast.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('sklearn\\linear_model\\_cd_fast.pyx',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\linear_model\\_cd_fast.pyx',
+   'DATA'),
+  ('sklearn\\linear_model\\_sag_fast.cp313-win_amd64.lib',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\linear_model\\_sag_fast.cp313-win_amd64.lib',
+   'DATA'),
+  ('sklearn\\linear_model\\_sag_fast.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\linear_model\\_sag_fast.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('sklearn\\linear_model\\_sag_fast.pyx.tp',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\linear_model\\_sag_fast.pyx.tp',
+   'DATA'),
+  ('sklearn\\linear_model\\_sgd_fast.cp313-win_amd64.lib',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\linear_model\\_sgd_fast.cp313-win_amd64.lib',
+   'DATA'),
+  ('sklearn\\linear_model\\_sgd_fast.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\linear_model\\_sgd_fast.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('sklearn\\linear_model\\_sgd_fast.pyx.tp',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\linear_model\\_sgd_fast.pyx.tp',
+   'DATA'),
+  ('sklearn\\linear_model\\meson.build',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\linear_model\\meson.build',
+   'DATA'),
+  ('sklearn\\manifold\\_barnes_hut_tsne.cp313-win_amd64.lib',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\manifold\\_barnes_hut_tsne.cp313-win_amd64.lib',
+   'DATA'),
+  ('sklearn\\manifold\\_barnes_hut_tsne.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\manifold\\_barnes_hut_tsne.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('sklearn\\manifold\\_barnes_hut_tsne.pyx',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\manifold\\_barnes_hut_tsne.pyx',
+   'DATA'),
+  ('sklearn\\manifold\\_utils.cp313-win_amd64.lib',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\manifold\\_utils.cp313-win_amd64.lib',
+   'DATA'),
+  ('sklearn\\manifold\\_utils.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\manifold\\_utils.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('sklearn\\manifold\\_utils.pyx',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\manifold\\_utils.pyx',
+   'DATA'),
+  ('sklearn\\manifold\\meson.build',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\manifold\\meson.build',
+   'DATA'),
+  ('sklearn\\meson.build',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\meson.build',
+   'DATA'),
+  ('sklearn\\metrics\\_dist_metrics.cp313-win_amd64.lib',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\metrics\\_dist_metrics.cp313-win_amd64.lib',
+   'DATA'),
+  ('sklearn\\metrics\\_dist_metrics.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\metrics\\_dist_metrics.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('sklearn\\metrics\\_dist_metrics.pxd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\metrics\\_dist_metrics.pxd',
+   'DATA'),
+  ('sklearn\\metrics\\_dist_metrics.pxd.tp',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\metrics\\_dist_metrics.pxd.tp',
+   'DATA'),
+  ('sklearn\\metrics\\_dist_metrics.pyx.tp',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\metrics\\_dist_metrics.pyx.tp',
+   'DATA'),
+  ('sklearn\\metrics\\_pairwise_distances_reduction\\_argkmin.cp313-win_amd64.lib',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\metrics\\_pairwise_distances_reduction\\_argkmin.cp313-win_amd64.lib',
+   'DATA'),
+  ('sklearn\\metrics\\_pairwise_distances_reduction\\_argkmin.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\metrics\\_pairwise_distances_reduction\\_argkmin.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('sklearn\\metrics\\_pairwise_distances_reduction\\_argkmin.pxd.tp',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\metrics\\_pairwise_distances_reduction\\_argkmin.pxd.tp',
+   'DATA'),
+  ('sklearn\\metrics\\_pairwise_distances_reduction\\_argkmin.pyx.tp',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\metrics\\_pairwise_distances_reduction\\_argkmin.pyx.tp',
+   'DATA'),
+  ('sklearn\\metrics\\_pairwise_distances_reduction\\_argkmin_classmode.cp313-win_amd64.lib',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\metrics\\_pairwise_distances_reduction\\_argkmin_classmode.cp313-win_amd64.lib',
+   'DATA'),
+  ('sklearn\\metrics\\_pairwise_distances_reduction\\_argkmin_classmode.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\metrics\\_pairwise_distances_reduction\\_argkmin_classmode.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('sklearn\\metrics\\_pairwise_distances_reduction\\_argkmin_classmode.pyx.tp',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\metrics\\_pairwise_distances_reduction\\_argkmin_classmode.pyx.tp',
+   'DATA'),
+  ('sklearn\\metrics\\_pairwise_distances_reduction\\_base.cp313-win_amd64.lib',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\metrics\\_pairwise_distances_reduction\\_base.cp313-win_amd64.lib',
+   'DATA'),
+  ('sklearn\\metrics\\_pairwise_distances_reduction\\_base.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\metrics\\_pairwise_distances_reduction\\_base.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('sklearn\\metrics\\_pairwise_distances_reduction\\_base.pxd.tp',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\metrics\\_pairwise_distances_reduction\\_base.pxd.tp',
+   'DATA'),
+  ('sklearn\\metrics\\_pairwise_distances_reduction\\_base.pyx.tp',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\metrics\\_pairwise_distances_reduction\\_base.pyx.tp',
+   'DATA'),
+  ('sklearn\\metrics\\_pairwise_distances_reduction\\_classmode.pxd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\metrics\\_pairwise_distances_reduction\\_classmode.pxd',
+   'DATA'),
+  ('sklearn\\metrics\\_pairwise_distances_reduction\\_datasets_pair.cp313-win_amd64.lib',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\metrics\\_pairwise_distances_reduction\\_datasets_pair.cp313-win_amd64.lib',
+   'DATA'),
+  ('sklearn\\metrics\\_pairwise_distances_reduction\\_datasets_pair.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\metrics\\_pairwise_distances_reduction\\_datasets_pair.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('sklearn\\metrics\\_pairwise_distances_reduction\\_datasets_pair.pxd.tp',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\metrics\\_pairwise_distances_reduction\\_datasets_pair.pxd.tp',
+   'DATA'),
+  ('sklearn\\metrics\\_pairwise_distances_reduction\\_datasets_pair.pyx.tp',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\metrics\\_pairwise_distances_reduction\\_datasets_pair.pyx.tp',
+   'DATA'),
+  ('sklearn\\metrics\\_pairwise_distances_reduction\\_middle_term_computer.cp313-win_amd64.lib',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\metrics\\_pairwise_distances_reduction\\_middle_term_computer.cp313-win_amd64.lib',
+   'DATA'),
+  ('sklearn\\metrics\\_pairwise_distances_reduction\\_middle_term_computer.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\metrics\\_pairwise_distances_reduction\\_middle_term_computer.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('sklearn\\metrics\\_pairwise_distances_reduction\\_middle_term_computer.pxd.tp',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\metrics\\_pairwise_distances_reduction\\_middle_term_computer.pxd.tp',
+   'DATA'),
+  ('sklearn\\metrics\\_pairwise_distances_reduction\\_middle_term_computer.pyx.tp',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\metrics\\_pairwise_distances_reduction\\_middle_term_computer.pyx.tp',
+   'DATA'),
+  ('sklearn\\metrics\\_pairwise_distances_reduction\\_radius_neighbors.cp313-win_amd64.lib',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\metrics\\_pairwise_distances_reduction\\_radius_neighbors.cp313-win_amd64.lib',
+   'DATA'),
+  ('sklearn\\metrics\\_pairwise_distances_reduction\\_radius_neighbors.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\metrics\\_pairwise_distances_reduction\\_radius_neighbors.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('sklearn\\metrics\\_pairwise_distances_reduction\\_radius_neighbors.pxd.tp',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\metrics\\_pairwise_distances_reduction\\_radius_neighbors.pxd.tp',
+   'DATA'),
+  ('sklearn\\metrics\\_pairwise_distances_reduction\\_radius_neighbors.pyx.tp',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\metrics\\_pairwise_distances_reduction\\_radius_neighbors.pyx.tp',
+   'DATA'),
+  ('sklearn\\metrics\\_pairwise_distances_reduction\\_radius_neighbors_classmode.cp313-win_amd64.lib',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\metrics\\_pairwise_distances_reduction\\_radius_neighbors_classmode.cp313-win_amd64.lib',
+   'DATA'),
+  ('sklearn\\metrics\\_pairwise_distances_reduction\\_radius_neighbors_classmode.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\metrics\\_pairwise_distances_reduction\\_radius_neighbors_classmode.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('sklearn\\metrics\\_pairwise_distances_reduction\\_radius_neighbors_classmode.pyx.tp',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\metrics\\_pairwise_distances_reduction\\_radius_neighbors_classmode.pyx.tp',
+   'DATA'),
+  ('sklearn\\metrics\\_pairwise_distances_reduction\\meson.build',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\metrics\\_pairwise_distances_reduction\\meson.build',
+   'DATA'),
+  ('sklearn\\metrics\\_pairwise_fast.cp313-win_amd64.lib',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\metrics\\_pairwise_fast.cp313-win_amd64.lib',
+   'DATA'),
+  ('sklearn\\metrics\\_pairwise_fast.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\metrics\\_pairwise_fast.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('sklearn\\metrics\\_pairwise_fast.pyx',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\metrics\\_pairwise_fast.pyx',
+   'DATA'),
+  ('sklearn\\metrics\\cluster\\_expected_mutual_info_fast.cp313-win_amd64.lib',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\metrics\\cluster\\_expected_mutual_info_fast.cp313-win_amd64.lib',
+   'DATA'),
+  ('sklearn\\metrics\\cluster\\_expected_mutual_info_fast.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\metrics\\cluster\\_expected_mutual_info_fast.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('sklearn\\metrics\\cluster\\_expected_mutual_info_fast.pyx',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\metrics\\cluster\\_expected_mutual_info_fast.pyx',
+   'DATA'),
+  ('sklearn\\metrics\\cluster\\meson.build',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\metrics\\cluster\\meson.build',
+   'DATA'),
+  ('sklearn\\metrics\\meson.build',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\metrics\\meson.build',
+   'DATA'),
+  ('sklearn\\neighbors\\_ball_tree.cp313-win_amd64.lib',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\neighbors\\_ball_tree.cp313-win_amd64.lib',
+   'DATA'),
+  ('sklearn\\neighbors\\_ball_tree.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\neighbors\\_ball_tree.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('sklearn\\neighbors\\_ball_tree.pyx.tp',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\neighbors\\_ball_tree.pyx.tp',
+   'DATA'),
+  ('sklearn\\neighbors\\_binary_tree.pxi.tp',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\neighbors\\_binary_tree.pxi.tp',
+   'DATA'),
+  ('sklearn\\neighbors\\_kd_tree.cp313-win_amd64.lib',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\neighbors\\_kd_tree.cp313-win_amd64.lib',
+   'DATA'),
+  ('sklearn\\neighbors\\_kd_tree.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\neighbors\\_kd_tree.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('sklearn\\neighbors\\_kd_tree.pyx.tp',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\neighbors\\_kd_tree.pyx.tp',
+   'DATA'),
+  ('sklearn\\neighbors\\_partition_nodes.cp313-win_amd64.lib',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\neighbors\\_partition_nodes.cp313-win_amd64.lib',
+   'DATA'),
+  ('sklearn\\neighbors\\_partition_nodes.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\neighbors\\_partition_nodes.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('sklearn\\neighbors\\_partition_nodes.pxd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\neighbors\\_partition_nodes.pxd',
+   'DATA'),
+  ('sklearn\\neighbors\\_partition_nodes.pyx',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\neighbors\\_partition_nodes.pyx',
+   'DATA'),
+  ('sklearn\\neighbors\\_quad_tree.cp313-win_amd64.lib',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\neighbors\\_quad_tree.cp313-win_amd64.lib',
+   'DATA'),
+  ('sklearn\\neighbors\\_quad_tree.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\neighbors\\_quad_tree.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('sklearn\\neighbors\\_quad_tree.pxd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\neighbors\\_quad_tree.pxd',
+   'DATA'),
+  ('sklearn\\neighbors\\_quad_tree.pyx',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\neighbors\\_quad_tree.pyx',
+   'DATA'),
+  ('sklearn\\neighbors\\meson.build',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\neighbors\\meson.build',
+   'DATA'),
+  ('sklearn\\preprocessing\\_csr_polynomial_expansion.cp313-win_amd64.lib',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\preprocessing\\_csr_polynomial_expansion.cp313-win_amd64.lib',
+   'DATA'),
+  ('sklearn\\preprocessing\\_csr_polynomial_expansion.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\preprocessing\\_csr_polynomial_expansion.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('sklearn\\preprocessing\\_csr_polynomial_expansion.pyx',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\preprocessing\\_csr_polynomial_expansion.pyx',
+   'DATA'),
+  ('sklearn\\preprocessing\\_target_encoder_fast.cp313-win_amd64.lib',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\preprocessing\\_target_encoder_fast.cp313-win_amd64.lib',
+   'DATA'),
+  ('sklearn\\preprocessing\\_target_encoder_fast.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\preprocessing\\_target_encoder_fast.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('sklearn\\preprocessing\\_target_encoder_fast.pyx',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\preprocessing\\_target_encoder_fast.pyx',
+   'DATA'),
+  ('sklearn\\preprocessing\\meson.build',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\preprocessing\\meson.build',
+   'DATA'),
+  ('sklearn\\svm\\_liblinear.cp313-win_amd64.lib',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\svm\\_liblinear.cp313-win_amd64.lib',
+   'DATA'),
+  ('sklearn\\svm\\_liblinear.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\svm\\_liblinear.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('sklearn\\svm\\_liblinear.pxi',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\svm\\_liblinear.pxi',
+   'DATA'),
+  ('sklearn\\svm\\_liblinear.pyx',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\svm\\_liblinear.pyx',
+   'DATA'),
+  ('sklearn\\svm\\_libsvm.cp313-win_amd64.lib',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\svm\\_libsvm.cp313-win_amd64.lib',
+   'DATA'),
+  ('sklearn\\svm\\_libsvm.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\svm\\_libsvm.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('sklearn\\svm\\_libsvm.pxi',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\svm\\_libsvm.pxi',
+   'DATA'),
+  ('sklearn\\svm\\_libsvm.pyx',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\svm\\_libsvm.pyx',
+   'DATA'),
+  ('sklearn\\svm\\_libsvm_sparse.cp313-win_amd64.lib',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\svm\\_libsvm_sparse.cp313-win_amd64.lib',
+   'DATA'),
+  ('sklearn\\svm\\_libsvm_sparse.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\svm\\_libsvm_sparse.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('sklearn\\svm\\_libsvm_sparse.pyx',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\svm\\_libsvm_sparse.pyx',
+   'DATA'),
+  ('sklearn\\svm\\_newrand.cp313-win_amd64.lib',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\svm\\_newrand.cp313-win_amd64.lib',
+   'DATA'),
+  ('sklearn\\svm\\_newrand.pyx',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\svm\\_newrand.pyx',
+   'DATA'),
+  ('sklearn\\svm\\meson.build',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\svm\\meson.build',
+   'DATA'),
+  ('sklearn\\svm\\src\\liblinear\\COPYRIGHT',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\svm\\src\\liblinear\\COPYRIGHT',
+   'DATA'),
+  ('sklearn\\svm\\src\\liblinear\\_cython_blas_helpers.h',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\svm\\src\\liblinear\\_cython_blas_helpers.h',
+   'DATA'),
+  ('sklearn\\svm\\src\\liblinear\\liblinear_helper.c',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\svm\\src\\liblinear\\liblinear_helper.c',
+   'DATA'),
+  ('sklearn\\svm\\src\\liblinear\\linear.cpp',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\svm\\src\\liblinear\\linear.cpp',
+   'DATA'),
+  ('sklearn\\svm\\src\\liblinear\\linear.h',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\svm\\src\\liblinear\\linear.h',
+   'DATA'),
+  ('sklearn\\svm\\src\\liblinear\\tron.cpp',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\svm\\src\\liblinear\\tron.cpp',
+   'DATA'),
+  ('sklearn\\svm\\src\\liblinear\\tron.h',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\svm\\src\\liblinear\\tron.h',
+   'DATA'),
+  ('sklearn\\svm\\src\\libsvm\\LIBSVM_CHANGES',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\svm\\src\\libsvm\\LIBSVM_CHANGES',
+   'DATA'),
+  ('sklearn\\svm\\src\\libsvm\\_svm_cython_blas_helpers.h',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\svm\\src\\libsvm\\_svm_cython_blas_helpers.h',
+   'DATA'),
+  ('sklearn\\svm\\src\\libsvm\\libsvm_helper.c',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\svm\\src\\libsvm\\libsvm_helper.c',
+   'DATA'),
+  ('sklearn\\svm\\src\\libsvm\\libsvm_sparse_helper.c',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\svm\\src\\libsvm\\libsvm_sparse_helper.c',
+   'DATA'),
+  ('sklearn\\svm\\src\\libsvm\\libsvm_template.cpp',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\svm\\src\\libsvm\\libsvm_template.cpp',
+   'DATA'),
+  ('sklearn\\svm\\src\\libsvm\\svm.cpp',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\svm\\src\\libsvm\\svm.cpp',
+   'DATA'),
+  ('sklearn\\svm\\src\\libsvm\\svm.h',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\svm\\src\\libsvm\\svm.h',
+   'DATA'),
+  ('sklearn\\svm\\src\\newrand\\newrand.h',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\svm\\src\\newrand\\newrand.h',
+   'DATA'),
+  ('sklearn\\tree\\_criterion.cp313-win_amd64.lib',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\tree\\_criterion.cp313-win_amd64.lib',
+   'DATA'),
+  ('sklearn\\tree\\_criterion.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\tree\\_criterion.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('sklearn\\tree\\_criterion.pxd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\tree\\_criterion.pxd',
+   'DATA'),
+  ('sklearn\\tree\\_criterion.pyx',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\tree\\_criterion.pyx',
+   'DATA'),
+  ('sklearn\\tree\\_partitioner.cp313-win_amd64.lib',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\tree\\_partitioner.cp313-win_amd64.lib',
+   'DATA'),
+  ('sklearn\\tree\\_partitioner.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\tree\\_partitioner.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('sklearn\\tree\\_partitioner.pxd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\tree\\_partitioner.pxd',
+   'DATA'),
+  ('sklearn\\tree\\_partitioner.pyx',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\tree\\_partitioner.pyx',
+   'DATA'),
+  ('sklearn\\tree\\_splitter.cp313-win_amd64.lib',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\tree\\_splitter.cp313-win_amd64.lib',
+   'DATA'),
+  ('sklearn\\tree\\_splitter.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\tree\\_splitter.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('sklearn\\tree\\_splitter.pxd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\tree\\_splitter.pxd',
+   'DATA'),
+  ('sklearn\\tree\\_splitter.pyx',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\tree\\_splitter.pyx',
+   'DATA'),
+  ('sklearn\\tree\\_tree.cp313-win_amd64.lib',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\tree\\_tree.cp313-win_amd64.lib',
+   'DATA'),
+  ('sklearn\\tree\\_tree.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\tree\\_tree.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('sklearn\\tree\\_tree.pxd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\tree\\_tree.pxd',
+   'DATA'),
+  ('sklearn\\tree\\_tree.pyx',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\tree\\_tree.pyx',
+   'DATA'),
+  ('sklearn\\tree\\_utils.cp313-win_amd64.lib',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\tree\\_utils.cp313-win_amd64.lib',
+   'DATA'),
+  ('sklearn\\tree\\_utils.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\tree\\_utils.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('sklearn\\tree\\_utils.pxd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\tree\\_utils.pxd',
+   'DATA'),
+  ('sklearn\\tree\\_utils.pyx',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\tree\\_utils.pyx',
+   'DATA'),
+  ('sklearn\\tree\\meson.build',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\tree\\meson.build',
+   'DATA'),
+  ('sklearn\\utils\\_bitset.cp313-win_amd64.lib',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\utils\\_bitset.cp313-win_amd64.lib',
+   'DATA'),
+  ('sklearn\\utils\\_bitset.pxd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\utils\\_bitset.pxd',
+   'DATA'),
+  ('sklearn\\utils\\_bitset.pyx',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\utils\\_bitset.pyx',
+   'DATA'),
+  ('sklearn\\utils\\_blas_int.pxi.in',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\utils\\_blas_int.pxi.in',
+   'DATA'),
+  ('sklearn\\utils\\_cython_blas.cp313-win_amd64.lib',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\utils\\_cython_blas.cp313-win_amd64.lib',
+   'DATA'),
+  ('sklearn\\utils\\_cython_blas.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\utils\\_cython_blas.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('sklearn\\utils\\_cython_blas.pxd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\utils\\_cython_blas.pxd',
+   'DATA'),
+  ('sklearn\\utils\\_cython_blas.pyx',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\utils\\_cython_blas.pyx',
+   'DATA'),
+  ('sklearn\\utils\\_fast_dict.cp313-win_amd64.lib',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\utils\\_fast_dict.cp313-win_amd64.lib',
+   'DATA'),
+  ('sklearn\\utils\\_fast_dict.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\utils\\_fast_dict.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('sklearn\\utils\\_fast_dict.pxd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\utils\\_fast_dict.pxd',
+   'DATA'),
+  ('sklearn\\utils\\_fast_dict.pyx',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\utils\\_fast_dict.pyx',
+   'DATA'),
+  ('sklearn\\utils\\_heap.cp313-win_amd64.lib',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\utils\\_heap.cp313-win_amd64.lib',
+   'DATA'),
+  ('sklearn\\utils\\_heap.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\utils\\_heap.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('sklearn\\utils\\_heap.pxd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\utils\\_heap.pxd',
+   'DATA'),
+  ('sklearn\\utils\\_heap.pyx',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\utils\\_heap.pyx',
+   'DATA'),
+  ('sklearn\\utils\\_isfinite.cp313-win_amd64.lib',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\utils\\_isfinite.cp313-win_amd64.lib',
+   'DATA'),
+  ('sklearn\\utils\\_isfinite.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\utils\\_isfinite.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('sklearn\\utils\\_isfinite.pyx',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\utils\\_isfinite.pyx',
+   'DATA'),
+  ('sklearn\\utils\\_openmp_helpers.cp313-win_amd64.lib',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\utils\\_openmp_helpers.cp313-win_amd64.lib',
+   'DATA'),
+  ('sklearn\\utils\\_openmp_helpers.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\utils\\_openmp_helpers.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('sklearn\\utils\\_openmp_helpers.pxd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\utils\\_openmp_helpers.pxd',
+   'DATA'),
+  ('sklearn\\utils\\_openmp_helpers.pyx',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\utils\\_openmp_helpers.pyx',
+   'DATA'),
+  ('sklearn\\utils\\_random.cp313-win_amd64.lib',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\utils\\_random.cp313-win_amd64.lib',
+   'DATA'),
+  ('sklearn\\utils\\_random.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\utils\\_random.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('sklearn\\utils\\_random.pxd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\utils\\_random.pxd',
+   'DATA'),
+  ('sklearn\\utils\\_random.pyx',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\utils\\_random.pyx',
+   'DATA'),
+  ('sklearn\\utils\\_repr_html\\estimator.css',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\utils\\_repr_html\\estimator.css',
+   'DATA'),
+  ('sklearn\\utils\\_repr_html\\estimator.js',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\utils\\_repr_html\\estimator.js',
+   'DATA'),
+  ('sklearn\\utils\\_repr_html\\features.css',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\utils\\_repr_html\\features.css',
+   'DATA'),
+  ('sklearn\\utils\\_repr_html\\params.css',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\utils\\_repr_html\\params.css',
+   'DATA'),
+  ('sklearn\\utils\\_seq_dataset.cp313-win_amd64.lib',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\utils\\_seq_dataset.cp313-win_amd64.lib',
+   'DATA'),
+  ('sklearn\\utils\\_seq_dataset.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\utils\\_seq_dataset.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('sklearn\\utils\\_seq_dataset.pxd.tp',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\utils\\_seq_dataset.pxd.tp',
+   'DATA'),
+  ('sklearn\\utils\\_seq_dataset.pyx.tp',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\utils\\_seq_dataset.pyx.tp',
+   'DATA'),
+  ('sklearn\\utils\\_sorting.cp313-win_amd64.lib',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\utils\\_sorting.cp313-win_amd64.lib',
+   'DATA'),
+  ('sklearn\\utils\\_sorting.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\utils\\_sorting.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('sklearn\\utils\\_sorting.pxd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\utils\\_sorting.pxd',
+   'DATA'),
+  ('sklearn\\utils\\_sorting.pyx',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\utils\\_sorting.pyx',
+   'DATA'),
+  ('sklearn\\utils\\_typedefs.cp313-win_amd64.lib',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\utils\\_typedefs.cp313-win_amd64.lib',
+   'DATA'),
+  ('sklearn\\utils\\_typedefs.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\utils\\_typedefs.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('sklearn\\utils\\_typedefs.pxd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\utils\\_typedefs.pxd',
+   'DATA'),
+  ('sklearn\\utils\\_typedefs.pyx',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\utils\\_typedefs.pyx',
+   'DATA'),
+  ('sklearn\\utils\\_vector_sentinel.cp313-win_amd64.lib',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\utils\\_vector_sentinel.cp313-win_amd64.lib',
+   'DATA'),
+  ('sklearn\\utils\\_vector_sentinel.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\utils\\_vector_sentinel.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('sklearn\\utils\\_vector_sentinel.pxd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\utils\\_vector_sentinel.pxd',
+   'DATA'),
+  ('sklearn\\utils\\_vector_sentinel.pyx',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\utils\\_vector_sentinel.pyx',
+   'DATA'),
+  ('sklearn\\utils\\_weight_vector.cp313-win_amd64.lib',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\utils\\_weight_vector.cp313-win_amd64.lib',
+   'DATA'),
+  ('sklearn\\utils\\_weight_vector.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\utils\\_weight_vector.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('sklearn\\utils\\_weight_vector.pxd.tp',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\utils\\_weight_vector.pxd.tp',
+   'DATA'),
+  ('sklearn\\utils\\_weight_vector.pyx.tp',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\utils\\_weight_vector.pyx.tp',
+   'DATA'),
+  ('sklearn\\utils\\arrayfuncs.cp313-win_amd64.lib',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\utils\\arrayfuncs.cp313-win_amd64.lib',
+   'DATA'),
+  ('sklearn\\utils\\arrayfuncs.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\utils\\arrayfuncs.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('sklearn\\utils\\arrayfuncs.pyx',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\utils\\arrayfuncs.pyx',
+   'DATA'),
+  ('sklearn\\utils\\meson.build',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\utils\\meson.build',
+   'DATA'),
+  ('sklearn\\utils\\murmurhash.cp313-win_amd64.lib',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\utils\\murmurhash.cp313-win_amd64.lib',
+   'DATA'),
+  ('sklearn\\utils\\murmurhash.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\utils\\murmurhash.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('sklearn\\utils\\murmurhash.pxd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\utils\\murmurhash.pxd',
+   'DATA'),
+  ('sklearn\\utils\\murmurhash.pyx',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\utils\\murmurhash.pyx',
+   'DATA'),
+  ('sklearn\\utils\\sparsefuncs_fast.cp313-win_amd64.lib',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\utils\\sparsefuncs_fast.cp313-win_amd64.lib',
+   'DATA'),
+  ('sklearn\\utils\\sparsefuncs_fast.cp313-win_amd64.pyd',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\utils\\sparsefuncs_fast.cp313-win_amd64.pyd',
+   'EXTENSION'),
+  ('sklearn\\utils\\sparsefuncs_fast.pyx',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\utils\\sparsefuncs_fast.pyx',
+   'DATA'),
+  ('sklearn\\utils\\src\\MurmurHash3.cpp',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\utils\\src\\MurmurHash3.cpp',
+   'DATA'),
+  ('sklearn\\utils\\src\\MurmurHash3.h',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\sklearn\\utils\\src\\MurmurHash3.h',
+   'DATA'),
+  ('sqlite3.dll', 'C:\\Program Files\\HP\\HP One Agent\\sqlite3.dll', 'BINARY'),
+  ('ucrtbase.dll', 'D:\\anaconda3\\ucrtbase.dll', 'BINARY'),
+  ('ui\\assets\\index-Cnb88g0Q.js',
+   'D:\\New folder\\FileManagement\\ui\\assets\\index-Cnb88g0Q.js',
+   'DATA'),
+  ('ui\\assets\\index-ltqtsGVu.css',
+   'D:\\New folder\\FileManagement\\ui\\assets\\index-ltqtsGVu.css',
+   'DATA'),
+  ('ui\\brain-icon.svg',
+   'D:\\New folder\\FileManagement\\ui\\brain-icon.svg',
+   'DATA'),
+  ('ui\\filesense-icon.ico',
+   'D:\\New folder\\FileManagement\\ui\\filesense-icon.ico',
+   'DATA'),
+  ('ui\\filesense-icon.png',
+   'D:\\New folder\\FileManagement\\ui\\filesense-icon.png',
+   'DATA'),
+  ('ui\\index.html', 'D:\\New folder\\FileManagement\\ui\\index.html', 'DATA'),
+  ('unicodedata.pyd', 'D:\\anaconda3\\DLLs\\unicodedata.pyd', 'EXTENSION'),
+  ('webview\\js\\api.js',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\webview\\js\\api.js',
+   'DATA'),
+  ('webview\\js\\customize.js',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\webview\\js\\customize.js',
+   'DATA'),
+  ('webview\\js\\finish.js',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\webview\\js\\finish.js',
+   'DATA'),
+  ('webview\\js\\lib\\dom_json.js',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\webview\\js\\lib\\dom_json.js',
+   'DATA'),
+  ('webview\\js\\lib\\polyfill.js',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\webview\\js\\lib\\polyfill.js',
+   'DATA'),
+  ('webview\\js\\state.js',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\webview\\js\\state.js',
+   'DATA'),
+  ('webview\\lib\\Microsoft.Web.WebView2.Core.dll',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\webview\\lib\\Microsoft.Web.WebView2.Core.dll',
+   'BINARY'),
+  ('webview\\lib\\Microsoft.Web.WebView2.WinForms.dll',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\webview\\lib\\Microsoft.Web.WebView2.WinForms.dll',
+   'BINARY'),
+  ('webview\\lib\\WebBrowserInterop.x64.dll',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\webview\\lib\\WebBrowserInterop.x64.dll',
+   'BINARY'),
+  ('webview\\lib\\WebBrowserInterop.x86.dll',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\webview\\lib\\WebBrowserInterop.x86.dll',
+   'BINARY'),
+  ('webview\\lib\\pywebview-android.jar',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\webview\\lib\\pywebview-android.jar',
+   'DATA'),
+  ('webview\\lib\\runtimes\\win-arm64\\native\\WebView2Loader.dll',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\webview\\lib\\runtimes\\win-arm64\\native\\WebView2Loader.dll',
+   'BINARY'),
+  ('webview\\lib\\runtimes\\win-x64\\native\\WebView2Loader.dll',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\webview\\lib\\runtimes\\win-x64\\native\\WebView2Loader.dll',
+   'BINARY'),
+  ('webview\\lib\\runtimes\\win-x86\\native\\WebView2Loader.dll',
+   'D:\\New '
+   'folder\\FileManagement\\venv\\Lib\\site-packages\\webview\\lib\\runtimes\\win-x86\\native\\WebView2Loader.dll',
+   'BINARY'),
+  ('zlib.dll', 'D:\\anaconda3\\zlib.dll', 'BINARY')],)

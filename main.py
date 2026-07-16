@@ -8,7 +8,11 @@ def main():
     api = ApiBridge()
     
     # Path to the compiled UI files
-    base_dir = os.path.dirname(os.path.abspath(__file__))
+    if getattr(sys, 'frozen', False) and hasattr(sys, '_MEIPASS'):
+        base_dir = sys._MEIPASS
+    else:
+        base_dir = os.path.dirname(os.path.abspath(__file__))
+        
     ui_dir = os.path.join(base_dir, 'ui')
     index_html = os.path.join(ui_dir, 'index.html')
     
